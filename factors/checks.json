@@ -1,0 +1,551 @@
+{
+ "analytic": {
+  "ramp": {
+   "largest_derivative_error": 2.2737367544323206e-12,
+   "voltage_onset_error_ms": 0.0,
+   "slope_onset_error_ms": 2.220446049250313e-15
+  },
+  "gaussian_peaks": [
+   {
+    "height_mV": 95,
+    "width_ms": 0.28,
+    "largest_derivative_error": 0.5662019296525784,
+    "largest_derivative": 196.75049468709793,
+    "voltage_onset_error_ms": 4.990605721744146e-05,
+    "slope_onset_error_ms": 0.0007529904232654872
+   },
+   {
+    "height_mV": 84,
+    "width_ms": 0.21,
+    "largest_derivative_error": 1.108970520045176,
+    "largest_derivative": 224.1476433760481,
+    "voltage_onset_error_ms": 2.4292581439766536e-06,
+    "slope_onset_error_ms": 0.001426893272508778
+   },
+   {
+    "height_mV": 65,
+    "width_ms": 0.17,
+    "largest_derivative_error": 1.4942001901547712,
+    "largest_derivative": 205.91169030876975,
+    "voltage_onset_error_ms": 0.0001343424787823011,
+    "slope_onset_error_ms": 0.0016187460795737962
+   }
+  ]
+ },
+ "second_detector": {
+  "seeds": [
+   48000,
+   48019
+  ],
+  "heights": [
+   15,
+   20,
+   45
+  ],
+  "offsets": [
+   -15,
+   0,
+   15
+  ],
+  "traces": 180,
+  "candidates": 6280,
+  "candidate_mismatches": 0,
+  "decision_mismatches": 0,
+  "largest_onset_difference_ms": 1.4210854715202004e-14
+ },
+ "exact_tie": {
+  "offsets": 13,
+  "crossed": 12,
+  "missed": 1,
+  "flagged_as_tie": 13,
+  "largest_distance_from_threshold": 0.0
+ },
+ "window": {
+  "simulated": {
+   "traces": 2200,
+   "changed_traces": {
+    "gate on": 0,
+    "gate off": 0
+   },
+   "only_whole_record": [],
+   "only_local": []
+  },
+  "fixture_sweep_2": {
+   "traces": 1,
+   "changed_traces": {
+    "gate on": 0,
+    "gate off": 0
+   },
+   "only_whole_record": [],
+   "only_local": []
+  },
+  "measured": {
+   "traces": 12,
+   "changed_traces": {
+    "gate on": 4,
+    "gate off": 8
+   },
+   "only_whole_record": [
+    [
+     "sweep 20",
+     "gate on",
+     56910
+    ],
+    [
+     "sweep 20",
+     "gate off",
+     56910
+    ],
+    [
+     "sweep 22",
+     "gate on",
+     79993
+    ],
+    [
+     "sweep 22",
+     "gate off",
+     79993
+    ],
+    [
+     "sweep 18",
+     "gate on",
+     37333
+    ],
+    [
+     "sweep 18",
+     "gate off",
+     37333
+    ],
+    [
+     "sweep 12",
+     "gate off",
+     6834
+    ],
+    [
+     "sweep 13",
+     "gate off",
+     6289
+    ],
+    [
+     "sweep 14",
+     "gate off",
+     5847
+    ],
+    [
+     "sweep 15",
+     "gate off",
+     5466
+    ],
+    [
+     "sweep 16",
+     "gate on",
+     5762
+    ],
+    [
+     "sweep 16",
+     "gate off",
+     5762
+    ]
+   ],
+   "only_local": []
+  }
+ },
+ "clock": [
+  {
+   "sweep": 20,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 706.295000076294,
+    "time_unit": "Seconds",
+    "sweep_number": 20,
+    "samples": 330000
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 706.295000076294,
+    "time_unit": "Seconds",
+    "sweep_number": 20,
+    "samples": 330000
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 9.094947017729282e-13,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -71.83750493797714,
+   "highest_voltage_mV": 24.156251147360308,
+   "step_current_pA_raw": 169.99999932071353,
+   "step_current_pA_loaded": 169.99999932071353,
+   "step_duration_ms": 1000.0
+  },
+  {
+   "sweep": 21,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 709.280999660492,
+    "time_unit": "Seconds",
+    "sweep_number": 21,
+    "samples": 330000
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 709.280999660492,
+    "time_unit": "Seconds",
+    "sweep_number": 21,
+    "samples": 330000
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 9.094947017729282e-13,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -72.0875049498515,
+   "highest_voltage_mV": 25.30000043874603,
+   "step_current_pA_raw": 189.99999924079748,
+   "step_current_pA_loaded": 189.99999924079748,
+   "step_duration_ms": 1000.0
+  },
+  {
+   "sweep": 22,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 712.3099999427795,
+    "time_unit": "Seconds",
+    "sweep_number": 22,
+    "samples": 330000
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 712.3099999427795,
+    "time_unit": "Seconds",
+    "sweep_number": 22,
+    "samples": 330000
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 9.094947017729282e-13,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -72.10625037310514,
+   "highest_voltage_mV": 24.800000414997303,
+   "step_current_pA_raw": 209.9999991608814,
+   "step_current_pA_loaded": 209.9999991608814,
+   "step_duration_ms": 1000.0
+  },
+  {
+   "sweep": 18,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 695.8529996871948,
+    "time_unit": "Seconds",
+    "sweep_number": 18,
+    "samples": 280000
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 695.8529996871948,
+    "time_unit": "Seconds",
+    "sweep_number": 18,
+    "samples": 280000
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 9.094947017729282e-13,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -72.13750037458944,
+   "highest_voltage_mV": 22.26875029476938,
+   "step_current_pA_raw": 149.99999940062958,
+   "step_current_pA_loaded": 149.99999940062958,
+   "step_duration_ms": 1000.0
+  },
+  {
+   "sweep": 32,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 723.445999622345,
+    "time_unit": "Seconds",
+    "sweep_number": 32,
+    "samples": 980000
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 723.445999622345,
+    "time_unit": "Seconds",
+    "sweep_number": 32,
+    "samples": 980000
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 3.637978807091713e-12,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -71.6749988267429,
+   "highest_voltage_mV": 23.36875072848632,
+   "step_current_pA_raw": 177.499999290745,
+   "step_current_pA_loaded": 177.499999290745,
+   "step_duration_ms": 7097.38
+  },
+  {
+   "sweep": 33,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 732.8029999732971,
+    "time_unit": "Seconds",
+    "sweep_number": 33,
+    "samples": 980000
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 732.8029999732971,
+    "time_unit": "Seconds",
+    "sweep_number": 33,
+    "samples": 980000
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 3.637978807091713e-12,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -72.21250495578869,
+   "highest_voltage_mV": 21.881251420773353,
+   "step_current_pA_raw": 171.9999993127219,
+   "step_current_pA_loaded": 171.9999993127219,
+   "step_duration_ms": 6876.54
+  },
+  {
+   "sweep": 34,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 741.960000038147,
+    "time_unit": "Seconds",
+    "sweep_number": 34,
+    "samples": 980000
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 741.960000038147,
+    "time_unit": "Seconds",
+    "sweep_number": 34,
+    "samples": 980000
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 3.637978807091713e-12,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -72.22500190462443,
+   "highest_voltage_mV": 21.768750271020654,
+   "step_current_pA_raw": 185.4999992587786,
+   "step_current_pA_loaded": 185.4999992587786,
+   "step_duration_ms": 7417.08
+  },
+  {
+   "sweep": 12,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 690.3759999275208,
+    "time_unit": "Seconds",
+    "sweep_number": 12,
+    "samples": 32500
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 690.3759999275208,
+    "time_unit": "Seconds",
+    "sweep_number": 12,
+    "samples": 32500
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 1.1368683772161603e-13,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -72.37500343762804,
+   "highest_voltage_mV": -50.925001655868215,
+   "step_current_pA_raw": 99.99999960041973,
+   "step_current_pA_loaded": 99.99999960041973,
+   "step_duration_ms": 500.0
+  },
+  {
+   "sweep": 13,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 691.2849998474121,
+    "time_unit": "Seconds",
+    "sweep_number": 13,
+    "samples": 32500
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 691.2849998474121,
+    "time_unit": "Seconds",
+    "sweep_number": 13,
+    "samples": 32500
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 1.1368683772161603e-13,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -72.02500494688292,
+   "highest_voltage_mV": -47.962499989278044,
+   "step_current_pA_raw": 109.99999956046169,
+   "step_current_pA_loaded": 109.99999956046169,
+   "step_duration_ms": 500.0
+  },
+  {
+   "sweep": 14,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 692.2239999771118,
+    "time_unit": "Seconds",
+    "sweep_number": 14,
+    "samples": 32500
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 692.2239999771118,
+    "time_unit": "Seconds",
+    "sweep_number": 14,
+    "samples": 32500
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 1.1368683772161603e-13,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -71.92499883861726,
+   "highest_voltage_mV": -44.41875287271691,
+   "step_current_pA_raw": 119.99999952050366,
+   "step_current_pA_loaded": 119.99999952050366,
+   "step_duration_ms": 500.0
+  },
+  {
+   "sweep": 15,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 693.1229996681213,
+    "time_unit": "Seconds",
+    "sweep_number": 15,
+    "samples": 32500
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 693.1229996681213,
+    "time_unit": "Seconds",
+    "sweep_number": 15,
+    "samples": 32500
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 1.1368683772161603e-13,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -72.01874884307014,
+   "highest_voltage_mV": -41.0000019473955,
+   "step_current_pA_raw": 129.99999948054563,
+   "step_current_pA_loaded": 129.99999948054563,
+   "step_duration_ms": 500.0
+  },
+  {
+   "sweep": 16,
+   "response": {
+    "unit": "volts",
+    "conversion": 0.0010000000474974513,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 694.0,
+    "time_unit": "Seconds",
+    "sweep_number": 16,
+    "samples": 32500
+   },
+   "stimulus": {
+    "unit": "amperes",
+    "conversion": 9.999999960041972e-13,
+    "offset": 0.0,
+    "dtype": "float32",
+    "rate_Hz": 50000.0,
+    "start_s": 694.0,
+    "time_unit": "Seconds",
+    "sweep_number": 16,
+    "samples": 32500
+   },
+   "step_ms_from_rate": 0.02,
+   "largest_clock_difference_ms": 1.1368683772161603e-13,
+   "largest_voltage_difference_mV": 0.0,
+   "median_voltage_before_step_mV": -72.02500494688292,
+   "highest_voltage_mV": -35.68750169506529,
+   "step_current_pA_raw": 139.9999994405876,
+   "step_current_pA_loaded": 139.9999994405876,
+   "step_duration_ms": 500.0
+  }
+ ]
+}

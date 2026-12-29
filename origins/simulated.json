@@ -1,0 +1,6025 @@
+{
+ "source": "simulated",
+ "original_sweep_2": {
+  "planted_ms": [
+   23.2,
+   38.2,
+   53.2,
+   68.2,
+   72.2,
+   76.2,
+   90.2,
+   91.3,
+   99.2
+  ],
+  "counts": {
+   "A": {
+    "-30": {
+     "voltage": 3,
+     "slope": 5,
+     "candidates": 7
+    },
+    "-25": {
+     "voltage": 4,
+     "slope": 5,
+     "candidates": 7
+    },
+    "-20": {
+     "voltage": 4,
+     "slope": 5,
+     "candidates": 7
+    },
+    "-15": {
+     "voltage": 6,
+     "slope": 6,
+     "candidates": 8
+    },
+    "-10": {
+     "voltage": 6,
+     "slope": 6,
+     "candidates": 8
+    },
+    "-5": {
+     "voltage": 6,
+     "slope": 6,
+     "candidates": 8
+    },
+    "0": {
+     "voltage": 6,
+     "slope": 6,
+     "candidates": 8
+    },
+    "5": {
+     "voltage": 6,
+     "slope": 7,
+     "candidates": 9
+    },
+    "10": {
+     "voltage": 7,
+     "slope": 7,
+     "candidates": 9
+    },
+    "15": {
+     "voltage": 7,
+     "slope": 7,
+     "candidates": 9
+    },
+    "20": {
+     "voltage": 7,
+     "slope": 7,
+     "candidates": 9
+    },
+    "25": {
+     "voltage": 7,
+     "slope": 7,
+     "candidates": 9
+    },
+    "30": {
+     "voltage": 8,
+     "slope": 7,
+     "candidates": 9
+    }
+   },
+   "B": {
+    "-30": {
+     "voltage": 3,
+     "slope": 7,
+     "candidates": 9
+    },
+    "-25": {
+     "voltage": 4,
+     "slope": 7,
+     "candidates": 9
+    },
+    "-20": {
+     "voltage": 4,
+     "slope": 7,
+     "candidates": 9
+    },
+    "-15": {
+     "voltage": 6,
+     "slope": 7,
+     "candidates": 9
+    },
+    "-10": {
+     "voltage": 6,
+     "slope": 7,
+     "candidates": 9
+    },
+    "-5": {
+     "voltage": 6,
+     "slope": 7,
+     "candidates": 9
+    },
+    "0": {
+     "voltage": 6,
+     "slope": 7,
+     "candidates": 9
+    },
+    "5": {
+     "voltage": 6,
+     "slope": 7,
+     "candidates": 9
+    },
+    "10": {
+     "voltage": 7,
+     "slope": 7,
+     "candidates": 9
+    },
+    "15": {
+     "voltage": 7,
+     "slope": 7,
+     "candidates": 9
+    },
+    "20": {
+     "voltage": 7,
+     "slope": 7,
+     "candidates": 9
+    },
+    "25": {
+     "voltage": 7,
+     "slope": 7,
+     "candidates": 9
+    },
+    "30": {
+     "voltage": 8,
+     "slope": 7,
+     "candidates": 9
+    }
+   },
+   "frozen": {
+    "-30": {
+     "voltage": 3,
+     "slope": 6,
+     "candidates": 8
+    },
+    "-25": {
+     "voltage": 4,
+     "slope": 6,
+     "candidates": 8
+    },
+    "-20": {
+     "voltage": 4,
+     "slope": 6,
+     "candidates": 8
+    },
+    "-15": {
+     "voltage": 6,
+     "slope": 6,
+     "candidates": 8
+    },
+    "-10": {
+     "voltage": 6,
+     "slope": 6,
+     "candidates": 8
+    },
+    "-5": {
+     "voltage": 6,
+     "slope": 6,
+     "candidates": 8
+    },
+    "0": {
+     "voltage": 6,
+     "slope": 6,
+     "candidates": 8
+    },
+    "5": {
+     "voltage": 6,
+     "slope": 6,
+     "candidates": 8
+    },
+    "10": {
+     "voltage": 7,
+     "slope": 6,
+     "candidates": 8
+    },
+    "15": {
+     "voltage": 7,
+     "slope": 6,
+     "candidates": 8
+    },
+    "20": {
+     "voltage": 7,
+     "slope": 6,
+     "candidates": 8
+    },
+    "25": {
+     "voltage": 7,
+     "slope": 6,
+     "candidates": 8
+    },
+    "30": {
+     "voltage": 7,
+     "slope": 6,
+     "candidates": 8
+    }
+   }
+  },
+  "changes": {
+   "A": {
+    "voltage": [
+     {
+      "peak_ms": 38.2,
+      "was": "threshold not reached",
+      "now": "accepted"
+     }
+    ],
+    "slope": [
+     {
+      "peak_ms": 99.2,
+      "was": "below -40 mV",
+      "now": "accepted"
+     }
+    ]
+   },
+   "B": {
+    "voltage": [
+     {
+      "peak_ms": 38.2,
+      "was": "threshold not reached",
+      "now": "accepted"
+     }
+    ],
+    "slope": []
+   },
+   "frozen": {
+    "voltage": [
+     {
+      "peak_ms": 38.2,
+      "was": "threshold not reached",
+      "now": "accepted"
+     }
+    ],
+    "slope": []
+   }
+  }
+ },
+ "new": {
+  "seeds": [
+   1000,
+   1199
+  ],
+  "traces": 200,
+  "planted_per_trace": 9,
+  "cases": {
+   "as recorded": {
+    "A": {
+     "candidates": {
+      "mean": 8.01,
+      "low": 8.0,
+      "high": 8.025,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.125,
+      "low": 5.075,
+      "high": 5.18,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3623406395895046,
+      "q05": 0.30993463415895517,
+      "q95": 0.4521902358208024,
+      "pairs": 1025
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 198,
+       "small prominence": 0,
+       "threshold not reached": 207,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "threshold not reached": 2
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.115,
+       "low": 6.07,
+       "high": 6.165,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.115,
+       "low": 6.07,
+       "high": 6.165,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.885,
+       "low": 2.835,
+       "high": 2.93,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 198,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 1223,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "accepted": 2
+       }
+      },
+      "traces_with_changed_count": 0
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.125,
+      "low": 5.075,
+      "high": 5.18,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3623406395895046,
+      "q05": 0.30993463415895517,
+      "q95": 0.4521902358208024,
+      "pairs": 1025
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 405,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.895,
+       "low": 1.85,
+       "high": 1.935,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 1421,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     }
+    }
+   },
+   "offset -15 mV": {
+    "A": {
+     "candidates": {
+      "mean": 7.615,
+      "low": 7.55,
+      "high": 7.685,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 4.53,
+      "low": 4.43,
+      "high": 4.620125,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.43799506571134117,
+      "q05": 0.37184296687600593,
+      "q95": 0.5553205505976049,
+      "pairs": 906
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 5.31,
+       "low": 5.205,
+       "high": 5.41,
+       "traces": 200
+      },
+      "found": {
+       "mean": 5.31,
+       "low": 5.205,
+       "high": 5.41,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 3.69,
+       "low": 3.59,
+       "high": 3.795,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 277,
+       "small prominence": 0,
+       "threshold not reached": 431,
+       "refractory": 30,
+       "accepted": 1062,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.09461537725442071,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "below -40 mV": 77,
+        "threshold not reached": 123
+       },
+       "broad": {
+        "threshold not reached": 44,
+        "accepted": 156
+       },
+       "second": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "burst 1": {
+        "threshold not reached": 7,
+        "accepted": 193
+       },
+       "burst 2": {
+        "threshold not reached": 10,
+        "accepted": 190
+       },
+       "close pair 1": {
+        "threshold not reached": 94,
+        "accepted": 106
+       },
+       "close pair 2": {
+        "threshold not reached": 149,
+        "refractory": 30,
+        "accepted": 21
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 112
+     },
+     "slope": {
+      "accepted": {
+       "mean": 5.72,
+       "low": 5.645,
+       "high": 5.795,
+       "traces": 200
+      },
+      "found": {
+       "mean": 5.72,
+       "low": 5.645,
+       "high": 5.795,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 3.28,
+       "low": 3.205,
+       "high": 3.355,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 277,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 1144,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "below -40 mV": 77,
+        "accepted": 123
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 79
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 4.53,
+      "low": 4.43,
+      "high": 4.620125,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.43799506571134117,
+      "q05": 0.37184296687600593,
+      "q95": 0.5553205505976049,
+      "pairs": 906
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 5.31,
+       "low": 5.205,
+       "high": 5.41,
+       "traces": 200
+      },
+      "found": {
+       "mean": 5.31,
+       "low": 5.205,
+       "high": 5.41,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 3.69,
+       "low": 3.59,
+       "high": 3.795,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 708,
+       "refractory": 30,
+       "accepted": 1062,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.09461537725442071,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 200
+       },
+       "broad": {
+        "threshold not reached": 44,
+        "accepted": 156
+       },
+       "second": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "burst 1": {
+        "threshold not reached": 7,
+        "accepted": 193
+       },
+       "burst 2": {
+        "threshold not reached": 10,
+        "accepted": 190
+       },
+       "close pair 1": {
+        "threshold not reached": 94,
+        "accepted": 106
+       },
+       "close pair 2": {
+        "threshold not reached": 149,
+        "refractory": 30,
+        "accepted": 21
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 112
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.895,
+       "low": 1.85,
+       "high": 1.935,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 1421,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     }
+    }
+   },
+   "offset +15 mV": {
+    "A": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 6.03,
+      "low": 5.97,
+      "high": 6.09,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.2989959132714617,
+      "q05": 0.2504049627286591,
+      "q95": 0.5125573878045842,
+      "pairs": 1206
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.925,
+       "low": 6.885,
+       "high": 6.96,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.925,
+       "low": 6.885,
+       "high": 6.96,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.075,
+       "low": 2.04,
+       "high": 2.115,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 215,
+       "refractory": 200,
+       "accepted": 1385,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 15,
+        "accepted": 185
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 177
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.895,
+       "low": 1.85,
+       "high": 1.935,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 1421,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 198
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 6.03,
+      "low": 5.97,
+      "high": 6.09,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.2989959132714617,
+      "q05": 0.2504049627286591,
+      "q95": 0.5125573878045842,
+      "pairs": 1206
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.925,
+       "low": 6.885,
+       "high": 6.96,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.925,
+       "low": 6.885,
+       "high": 6.96,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.075,
+       "low": 2.04,
+       "high": 2.115,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 215,
+       "refractory": 200,
+       "accepted": 1385,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 15,
+        "accepted": 185
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 177
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.895,
+       "low": 1.85,
+       "high": 1.935,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 1421,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     }
+    }
+   },
+   "drift -0.2 mV/ms": {
+    "A": {
+     "candidates": {
+      "mean": 7.995,
+      "low": 7.985,
+      "high": 8.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 4.52,
+      "low": 4.43,
+      "high": 4.61,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.42139392794996056,
+      "q05": 0.36431836353988556,
+      "q95": 0.49049616391840867,
+      "pairs": 904
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 5.495,
+       "low": 5.41,
+       "high": 5.57,
+       "traces": 200
+      },
+      "found": {
+       "mean": 5.495,
+       "low": 5.41,
+       "high": 5.57,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 3.505,
+       "low": 3.43,
+       "high": 3.59,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 201,
+       "small prominence": 0,
+       "threshold not reached": 483,
+       "refractory": 17,
+       "accepted": 1099,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.13107903352952377,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "below -40 mV": 1,
+        "threshold not reached": 199
+       },
+       "broad": {
+        "threshold not reached": 8,
+        "accepted": 192
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "threshold not reached": 2,
+        "accepted": 198
+       },
+       "burst 2": {
+        "threshold not reached": 5,
+        "accepted": 195
+       },
+       "close pair 1": {
+        "threshold not reached": 108,
+        "accepted": 92
+       },
+       "close pair 2": {
+        "threshold not reached": 161,
+        "refractory": 17,
+        "accepted": 22
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 96
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.09,
+       "low": 6.05,
+       "high": 6.135,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.09,
+       "low": 6.05,
+       "high": 6.135,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.91,
+       "low": 2.865,
+       "high": 2.95,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 201,
+       "small prominence": 0,
+       "threshold not reached": 181,
+       "refractory": 200,
+       "accepted": 1218,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04619654792625738,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "below -40 mV": 1,
+        "accepted": 199
+       },
+       "broad": {
+        "threshold not reached": 181,
+        "accepted": 19
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 5
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 4.52,
+      "low": 4.43,
+      "high": 4.61,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.42139392794996056,
+      "q05": 0.36431836353988556,
+      "q95": 0.49049616391840867,
+      "pairs": 904
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 5.495,
+       "low": 5.41,
+       "high": 5.57,
+       "traces": 200
+      },
+      "found": {
+       "mean": 5.495,
+       "low": 5.41,
+       "high": 5.57,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 3.505,
+       "low": 3.43,
+       "high": 3.59,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 684,
+       "refractory": 17,
+       "accepted": 1099,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.13107903352952377,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 200
+       },
+       "broad": {
+        "threshold not reached": 8,
+        "accepted": 192
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "threshold not reached": 2,
+        "accepted": 198
+       },
+       "burst 2": {
+        "threshold not reached": 5,
+        "accepted": 195
+       },
+       "close pair 1": {
+        "threshold not reached": 108,
+        "accepted": 92
+       },
+       "close pair 2": {
+        "threshold not reached": 161,
+        "refractory": 17,
+        "accepted": 22
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 96
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.095,
+       "low": 7.055,
+       "high": 7.135,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.095,
+       "low": 7.055,
+       "high": 7.135,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.905,
+       "low": 1.865,
+       "high": 1.945,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 181,
+       "refractory": 200,
+       "accepted": 1419,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04619654792625738,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 181,
+        "accepted": 19
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 2
+     }
+    }
+   },
+   "drift +0.2 mV/ms": {
+    "A": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.39,
+      "low": 5.315,
+      "high": 5.465,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.30608456983587473,
+      "q05": 0.24654680032746584,
+      "q95": 0.5189007866722877,
+      "pairs": 1078
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.28,
+       "low": 6.215,
+       "high": 6.345,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.28,
+       "low": 6.215,
+       "high": 6.345,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.72,
+       "low": 2.655,
+       "high": 2.785,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 344,
+       "refractory": 200,
+       "accepted": 1256,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 144,
+        "accepted": 56
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 48
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.11,
+       "low": 7.07,
+       "high": 7.155,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.11,
+       "low": 7.07,
+       "high": 7.155,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.89,
+       "low": 1.845,
+       "high": 1.93,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 178,
+       "refractory": 200,
+       "accepted": 1422,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.06290023494511843,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 178,
+        "accepted": 22
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 198
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.39,
+      "low": 5.315,
+      "high": 5.465,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.30608456983587473,
+      "q05": 0.24654680032746584,
+      "q95": 0.5189007866722877,
+      "pairs": 1078
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.28,
+       "low": 6.215,
+       "high": 6.345,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.28,
+       "low": 6.215,
+       "high": 6.345,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.72,
+       "low": 2.655,
+       "high": 2.785,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 344,
+       "refractory": 200,
+       "accepted": 1256,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 144,
+        "accepted": 56
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 48
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.11,
+       "low": 7.07,
+       "high": 7.155,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.11,
+       "low": 7.07,
+       "high": 7.155,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.89,
+       "low": 1.845,
+       "high": 1.93,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 178,
+       "refractory": 200,
+       "accepted": 1422,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.06290023494511843,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 178,
+        "accepted": 22
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 1
+     }
+    }
+   },
+   "slope threshold 20": {
+    "A": {
+     "candidates": {
+      "mean": 8.01,
+      "low": 8.0,
+      "high": 8.025,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.95,
+      "low": 5.905,
+      "high": 5.995,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.4102909278841551,
+      "q05": 0.34033809844046703,
+      "q95": 1.1786972334456691,
+      "pairs": 1190
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 198,
+       "small prominence": 0,
+       "threshold not reached": 207,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "threshold not reached": 2
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.94,
+       "low": 6.9048750000000005,
+       "high": 6.98,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.94,
+       "low": 6.9048750000000005,
+       "high": 6.98,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.06,
+       "low": 2.02,
+       "high": 2.0951249999999995,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 198,
+       "small prominence": 0,
+       "threshold not reached": 14,
+       "refractory": 200,
+       "accepted": 1388,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.11655143783323751,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 14,
+        "accepted": 186
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "accepted": 2
+       }
+      },
+      "traces_with_changed_count": 165
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.95,
+      "low": 5.905,
+      "high": 5.995,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.4102909278841551,
+      "q05": 0.34033809844046703,
+      "q95": 1.1786972334456691,
+      "pairs": 1190
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 405,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.93,
+       "low": 7.895,
+       "high": 7.960125,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.93,
+       "low": 7.895,
+       "high": 7.960125,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.07,
+       "low": 1.039875,
+       "high": 1.105,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 14,
+       "refractory": 200,
+       "accepted": 1586,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.11655143783323751,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 14,
+        "accepted": 186
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 165
+     }
+    }
+   },
+   "slope threshold 40": {
+    "A": {
+     "candidates": {
+      "mean": 8.01,
+      "low": 8.0,
+      "high": 8.025,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.02,
+      "low": 4.99,
+      "high": 5.055,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3342524520540948,
+      "q05": 0.2888343092760536,
+      "q95": 0.4065789540266129,
+      "pairs": 1004
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 198,
+       "small prominence": 0,
+       "threshold not reached": 207,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "threshold not reached": 2
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.01,
+       "low": 6.0,
+       "high": 6.025,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.01,
+       "low": 6.0,
+       "high": 6.025,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.99,
+       "low": 2.975,
+       "high": 3.0,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 198,
+       "small prominence": 0,
+       "threshold not reached": 200,
+       "refractory": 200,
+       "accepted": 1202,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.01905088777776598,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "accepted": 2
+       }
+      },
+      "traces_with_changed_count": 21
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.02,
+      "low": 4.99,
+      "high": 5.055,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3342524520540948,
+      "q05": 0.2888343092760536,
+      "q95": 0.4065789540266129,
+      "pairs": 1004
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 405,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.99,
+       "low": 6.975,
+       "high": 7.0,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.99,
+       "low": 6.975,
+       "high": 7.0,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.01,
+       "low": 2.0,
+       "high": 2.025,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 202,
+       "refractory": 200,
+       "accepted": 1398,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.01905088777776598,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "threshold not reached": 2,
+        "accepted": 198
+       }
+      },
+      "traces_with_changed_count": 23
+     }
+    }
+   },
+   "broadened 0.15 ms": {
+    "A": {
+     "candidates": {
+      "mean": 8.0,
+      "low": 8.0,
+      "high": 8.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 4.5,
+      "low": 4.41,
+      "high": 4.59,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.4617448215701856,
+      "q05": 0.4187277868718439,
+      "q95": 0.5174757948215594,
+      "pairs": 900
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 5.51,
+       "low": 5.435,
+       "high": 5.585,
+       "traces": 200
+      },
+      "found": {
+       "mean": 5.51,
+       "low": 5.435,
+       "high": 5.585,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 3.49,
+       "low": 3.415,
+       "high": 3.565,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 200,
+       "small prominence": 0,
+       "threshold not reached": 470,
+       "refractory": 28,
+       "accepted": 1102,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 200
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "threshold not reached": 1,
+        "accepted": 199
+       },
+       "burst 1": {
+        "threshold not reached": 1,
+        "accepted": 199
+       },
+       "burst 2": {
+        "threshold not reached": 8,
+        "accepted": 192
+       },
+       "close pair 1": {
+        "threshold not reached": 109,
+        "accepted": 91
+       },
+       "close pair 2": {
+        "threshold not reached": 151,
+        "refractory": 28,
+        "accepted": 21
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 97
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.095,
+       "low": 6.055,
+       "high": 6.135,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.095,
+       "low": 6.055,
+       "high": 6.135,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.905,
+       "low": 2.865,
+       "high": 2.945,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 200,
+       "small prominence": 0,
+       "threshold not reached": 181,
+       "refractory": 200,
+       "accepted": 1219,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.06286556467241411,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 181,
+        "accepted": 19
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 4
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 4.5,
+      "low": 4.41,
+      "high": 4.59,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.4617448215701856,
+      "q05": 0.4187277868718439,
+      "q95": 0.5174757948215594,
+      "pairs": 900
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 5.51,
+       "low": 5.435,
+       "high": 5.585,
+       "traces": 200
+      },
+      "found": {
+       "mean": 5.51,
+       "low": 5.435,
+       "high": 5.585,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 3.49,
+       "low": 3.415,
+       "high": 3.565,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 670,
+       "refractory": 28,
+       "accepted": 1102,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 200
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "threshold not reached": 1,
+        "accepted": 199
+       },
+       "burst 1": {
+        "threshold not reached": 1,
+        "accepted": 199
+       },
+       "burst 2": {
+        "threshold not reached": 8,
+        "accepted": 192
+       },
+       "close pair 1": {
+        "threshold not reached": 109,
+        "accepted": 91
+       },
+       "close pair 2": {
+        "threshold not reached": 151,
+        "refractory": 28,
+        "accepted": 21
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 97
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.075,
+       "low": 7.03,
+       "high": 7.12,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.075,
+       "low": 7.03,
+       "high": 7.12,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.925,
+       "low": 1.88,
+       "high": 1.97,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 185,
+       "refractory": 200,
+       "accepted": 1415,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.06286556467241411,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 181,
+        "accepted": 19
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "threshold not reached": 4,
+        "accepted": 196
+       }
+      },
+      "traces_with_changed_count": 6
+     }
+    }
+   },
+   "broadened 0.3 ms": {
+    "A": {
+     "candidates": {
+      "mean": 7.465,
+      "low": 7.385,
+      "high": 7.545,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 2.005,
+      "low": 1.895,
+      "high": 2.12,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.6422899994317248,
+      "q05": 0.5755717285033093,
+      "q95": 0.7438569995052404,
+      "pairs": 401
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 2.925,
+       "low": 2.825,
+       "high": 3.035,
+       "traces": 200
+      },
+      "found": {
+       "mean": 2.925,
+       "low": 2.825,
+       "high": 3.035,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 6.075,
+       "low": 5.965,
+       "high": 6.175,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 225,
+       "small prominence": 82,
+       "threshold not reached": 908,
+       "refractory": 0,
+       "accepted": 585,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "small and fast": {
+        "below -40 mV": 9,
+        "threshold not reached": 191
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "threshold not reached": 94,
+        "accepted": 106
+       },
+       "burst 1": {
+        "threshold not reached": 128,
+        "accepted": 72
+       },
+       "burst 2": {
+        "threshold not reached": 189,
+        "accepted": 11
+       },
+       "close pair 1": {
+        "below -40 mV": 4,
+        "small prominence": 31,
+        "threshold not reached": 165
+       },
+       "close pair 2": {
+        "below -40 mV": 12,
+        "small prominence": 51,
+        "threshold not reached": 137
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 200
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.035,
+       "low": 5.985,
+       "high": 6.085,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.035,
+       "low": 5.985,
+       "high": 6.085,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.965,
+       "low": 2.915,
+       "high": 3.015,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 225,
+       "small prominence": 82,
+       "threshold not reached": 184,
+       "refractory": 102,
+       "accepted": 1207,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.06290023494511843,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "below -40 mV": 9,
+        "accepted": 191
+       },
+       "broad": {
+        "threshold not reached": 184,
+        "accepted": 16
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "below -40 mV": 4,
+        "small prominence": 31,
+        "accepted": 165
+       },
+       "close pair 2": {
+        "below -40 mV": 12,
+        "small prominence": 51,
+        "refractory": 102,
+        "accepted": 35
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 16
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 8.12,
+      "low": 8.015,
+      "high": 8.225,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 2.005,
+      "low": 1.895,
+      "high": 2.12,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.6422899994317248,
+      "q05": 0.5755717285033093,
+      "q95": 0.7438569995052404,
+      "pairs": 401
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 2.925,
+       "low": 2.825,
+       "high": 3.035,
+       "traces": 200
+      },
+      "found": {
+       "mean": 2.925,
+       "low": 2.825,
+       "high": 3.035,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 6.075,
+       "low": 5.965,
+       "high": 6.175,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 176,
+       "threshold not reached": 1039,
+       "refractory": 0,
+       "accepted": 585,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "small and fast": {
+        "threshold not reached": 200
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "threshold not reached": 94,
+        "accepted": 106
+       },
+       "burst 1": {
+        "threshold not reached": 128,
+        "accepted": 72
+       },
+       "burst 2": {
+        "threshold not reached": 189,
+        "accepted": 11
+       },
+       "close pair 1": {
+        "small prominence": 35,
+        "threshold not reached": 165
+       },
+       "close pair 2": {
+        "small prominence": 63,
+        "threshold not reached": 137
+       },
+       "weak": {
+        "small prominence": 78,
+        "threshold not reached": 122
+       }
+      },
+      "traces_with_changed_count": 200
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.08,
+       "low": 6.045,
+       "high": 6.12,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.08,
+       "low": 6.045,
+       "high": 6.12,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.92,
+       "low": 2.88,
+       "high": 2.955,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 176,
+       "threshold not reached": 306,
+       "refractory": 102,
+       "accepted": 1216,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.06290023494511843,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 184,
+        "accepted": 16
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "small prominence": 35,
+        "accepted": 165
+       },
+       "close pair 2": {
+        "small prominence": 63,
+        "refractory": 102,
+        "accepted": 35
+       },
+       "weak": {
+        "small prominence": 78,
+        "threshold not reached": 122
+       }
+      },
+      "traces_with_changed_count": 200
+     }
+    }
+   },
+   "sampling / 2": {
+    "A": {
+     "candidates": {
+      "mean": 8.01,
+      "low": 8.0,
+      "high": 8.025,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.115,
+      "low": 5.065,
+      "high": 5.17,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.36600394391190605,
+      "q05": 0.31511002926621784,
+      "q95": 0.45300369493354464,
+      "pairs": 1023
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 198,
+       "small prominence": 0,
+       "threshold not reached": 207,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.13465319251338315,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "threshold not reached": 2
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.105,
+       "low": 6.065,
+       "high": 6.15,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.105,
+       "low": 6.065,
+       "high": 6.15,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.895,
+       "low": 2.85,
+       "high": 2.935,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 198,
+       "small prominence": 0,
+       "threshold not reached": 181,
+       "refractory": 200,
+       "accepted": 1221,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.07119654792626307,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 181,
+        "accepted": 19
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "accepted": 2
+       }
+      },
+      "traces_with_changed_count": 2
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.115,
+      "low": 5.065,
+      "high": 5.17,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.36600394391190605,
+      "q05": 0.31511002926621784,
+      "q95": 0.45300369493354464,
+      "pairs": 1023
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 405,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.13465319251338315,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.095,
+       "low": 7.055,
+       "high": 7.135,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.095,
+       "low": 7.055,
+       "high": 7.135,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.905,
+       "low": 1.865,
+       "high": 1.945,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 181,
+       "refractory": 200,
+       "accepted": 1419,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.07119654792626307,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 181,
+        "accepted": 19
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 2
+     }
+    }
+   },
+   "sampling / 4": {
+    "A": {
+     "candidates": {
+      "mean": 8.005,
+      "low": 8.0,
+      "high": 8.015,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.1,
+      "low": 5.05,
+      "high": 5.15,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3812277928698009,
+      "q05": 0.3350755037786527,
+      "q95": 0.46278961624422993,
+      "pairs": 1020
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 199,
+       "small prominence": 0,
+       "threshold not reached": 206,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.14461537725441787,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 3,
+        "accepted": 197
+       },
+       "close pair 2": {
+        "threshold not reached": 10,
+        "refractory": 187,
+        "accepted": 3
+       },
+       "weak": {
+        "below -40 mV": 199,
+        "threshold not reached": 1
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.08,
+       "low": 6.04,
+       "high": 6.125,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.08,
+       "low": 6.04,
+       "high": 6.125,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.92,
+       "low": 2.875,
+       "high": 2.96,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 199,
+       "small prominence": 0,
+       "threshold not reached": 185,
+       "refractory": 200,
+       "accepted": 1216,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.06290023494511843,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 185,
+        "accepted": 15
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 199,
+        "accepted": 1
+       }
+      },
+      "traces_with_changed_count": 7
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.1,
+      "low": 5.05,
+      "high": 5.15,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3812277928698009,
+      "q05": 0.3350755037786527,
+      "q95": 0.46278961624422993,
+      "pairs": 1020
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 405,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.14461537725441787,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 3,
+        "accepted": 197
+       },
+       "close pair 2": {
+        "threshold not reached": 10,
+        "refractory": 187,
+        "accepted": 3
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.075,
+       "low": 7.04,
+       "high": 7.115,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.075,
+       "low": 7.04,
+       "high": 7.115,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.925,
+       "low": 1.885,
+       "high": 1.96,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 185,
+       "refractory": 200,
+       "accepted": 1415,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.06290023494511843,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 185,
+        "accepted": 15
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 6
+     }
+    }
+   },
+   "slow bumps": {
+    "A": {
+     "candidates": {
+      "mean": 8.365,
+      "low": 8.3,
+      "high": 8.435,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.125,
+      "low": 5.075,
+      "high": 5.18,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3401396212755259,
+      "q05": 0.28523065988580354,
+      "q95": 0.44610798431545784,
+      "pairs": 1025
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 527,
+       "small prominence": 0,
+       "threshold not reached": 278,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "below -40 mV": 127,
+        "threshold not reached": 73
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.47,
+       "low": 6.395,
+       "high": 6.545,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.47,
+       "low": 6.395,
+       "high": 6.545,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.53,
+       "low": 2.455,
+       "high": 2.605,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 527,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 1294,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 127,
+        "accepted": 73
+       }
+      },
+      "traces_with_changed_count": 71
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.125,
+      "low": 5.075,
+      "high": 5.18,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3401396212755259,
+      "q05": 0.28523065988580354,
+      "q95": 0.44610798431545784,
+      "pairs": 1025
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 400,
+       "threshold not reached": 405,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.895,
+       "low": 1.85,
+       "high": 1.935,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 400,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 1421,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     }
+    }
+   },
+   "glitches at rest": {
+    "A": {
+     "candidates": {
+      "mean": 8.01,
+      "low": 8.0,
+      "high": 8.025,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.125,
+      "low": 5.075,
+      "high": 5.18,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3623406395895046,
+      "q05": 0.30993463415895517,
+      "q95": 0.4521902358208024,
+      "pairs": 1025
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 798,
+       "small prominence": 0,
+       "threshold not reached": 207,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "threshold not reached": 2
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.115,
+       "low": 6.07,
+       "high": 6.165,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.115,
+       "low": 6.07,
+       "high": 6.165,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.885,
+       "low": 2.835,
+       "high": 2.93,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 798,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 1223,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 198,
+        "accepted": 2
+       }
+      },
+      "traces_with_changed_count": 0
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 12.0,
+      "low": 12.0,
+      "high": 12.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.125,
+      "low": 5.075,
+      "high": 5.18,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3623406395895046,
+      "q05": 0.30993463415895517,
+      "q95": 0.4521902358208024,
+      "pairs": 1025
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.04,
+       "low": 6.015,
+       "high": 6.07,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.96,
+       "low": 2.93,
+       "high": 2.985,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 1005,
+       "refractory": 187,
+       "accepted": 1208,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 192,
+        "accepted": 8
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 9,
+        "refractory": 187,
+        "accepted": 4
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 0
+     },
+     "slope": {
+      "accepted": {
+       "mean": 10.105,
+       "low": 10.065,
+       "high": 10.15,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.895,
+       "low": 1.85,
+       "high": 1.935,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 3.0,
+       "low": 3.0,
+       "high": 3.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 2021,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 200
+     }
+    }
+   },
+   "glitches, offset +15 mV": {
+    "A": {
+     "candidates": {
+      "mean": 12.0,
+      "low": 12.0,
+      "high": 12.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 6.03,
+      "low": 5.97,
+      "high": 6.09,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.2989959132714617,
+      "q05": 0.2504049627286591,
+      "q95": 0.5125573878045842,
+      "pairs": 1206
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.925,
+       "low": 6.885,
+       "high": 6.96,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.925,
+       "low": 6.885,
+       "high": 6.96,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.075,
+       "low": 2.04,
+       "high": 2.115,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 815,
+       "refractory": 200,
+       "accepted": 1385,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 15,
+        "accepted": 185
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 177
+     },
+     "slope": {
+      "accepted": {
+       "mean": 10.105,
+       "low": 10.065,
+       "high": 10.15,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.895,
+       "low": 1.85,
+       "high": 1.935,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 3.0,
+       "low": 3.0,
+       "high": 3.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 2021,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 200
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 12.0,
+      "low": 12.0,
+      "high": 12.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 6.03,
+      "low": 5.97,
+      "high": 6.09,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.2989959132714617,
+      "q05": 0.2504049627286591,
+      "q95": 0.5125573878045842,
+      "pairs": 1206
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.925,
+       "low": 6.885,
+       "high": 6.96,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.925,
+       "low": 6.885,
+       "high": 6.96,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.075,
+       "low": 2.04,
+       "high": 2.115,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 815,
+       "refractory": 200,
+       "accepted": 1385,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 15,
+        "accepted": 185
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 177
+     },
+     "slope": {
+      "accepted": {
+       "mean": 10.105,
+       "low": 10.065,
+       "high": 10.15,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.105,
+       "low": 7.065,
+       "high": 7.15,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.895,
+       "low": 1.85,
+       "high": 1.935,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 3.0,
+       "low": 3.0,
+       "high": 3.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 179,
+       "refractory": 200,
+       "accepted": 2021,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04935440663305002,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 179,
+        "accepted": 21
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 200
+     }
+    }
+   },
+   "gain 0.9": {
+    "A": {
+     "candidates": {
+      "mean": 8.42,
+      "low": 8.354875,
+      "high": 8.49,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.075,
+      "low": 5.035,
+      "high": 5.115,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3445578284541284,
+      "q05": 0.2960803082561313,
+      "q95": 0.4255177280345343,
+      "pairs": 1015
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.07,
+       "low": 6.039875,
+       "high": 6.105,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.07,
+       "low": 6.039875,
+       "high": 6.105,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.93,
+       "low": 2.895,
+       "high": 2.9601249999999992,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 116,
+       "small prominence": 0,
+       "threshold not reached": 277,
+       "refractory": 193,
+       "accepted": 1214,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 186,
+        "accepted": 14
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 3,
+        "accepted": 197
+       },
+       "close pair 2": {
+        "threshold not reached": 4,
+        "refractory": 193,
+        "accepted": 3
+       },
+       "weak": {
+        "below -40 mV": 116,
+        "threshold not reached": 84
+       }
+      },
+      "traces_with_changed_count": 6
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.44,
+       "low": 6.37,
+       "high": 6.515,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.44,
+       "low": 6.37,
+       "high": 6.515,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.56,
+       "low": 2.485,
+       "high": 2.63,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 116,
+       "small prominence": 0,
+       "threshold not reached": 196,
+       "refractory": 200,
+       "accepted": 1288,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04619654792625738,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 196,
+        "accepted": 4
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 116,
+        "accepted": 84
+       }
+      },
+      "traces_with_changed_count": 91
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.075,
+      "low": 5.035,
+      "high": 5.115,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3445578284541284,
+      "q05": 0.2960803082561313,
+      "q95": 0.4255177280345343,
+      "pairs": 1015
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.07,
+       "low": 6.039875,
+       "high": 6.105,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.07,
+       "low": 6.039875,
+       "high": 6.105,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.93,
+       "low": 2.895,
+       "high": 2.9601249999999992,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 393,
+       "refractory": 193,
+       "accepted": 1214,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 186,
+        "accepted": 14
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 3,
+        "accepted": 197
+       },
+       "close pair 2": {
+        "threshold not reached": 4,
+        "refractory": 193,
+        "accepted": 3
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 6
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.02,
+       "low": 7.005,
+       "high": 7.04,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.02,
+       "low": 7.005,
+       "high": 7.04,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.98,
+       "low": 1.96,
+       "high": 1.995,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 196,
+       "refractory": 200,
+       "accepted": 1404,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.04619654792625738,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 196,
+        "accepted": 4
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 17
+     }
+    }
+   },
+   "gain 1.1": {
+    "A": {
+     "candidates": {
+      "mean": 8.0,
+      "low": 8.0,
+      "high": 8.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.3,
+      "low": 5.235,
+      "high": 5.37,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3793785938555061,
+      "q05": 0.3223627864329295,
+      "q95": 0.4913840470705459,
+      "pairs": 1060
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.01,
+       "low": 6.0,
+       "high": 6.025,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.01,
+       "low": 6.0,
+       "high": 6.025,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.99,
+       "low": 2.975,
+       "high": 3.0,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 200,
+       "small prominence": 0,
+       "threshold not reached": 214,
+       "refractory": 184,
+       "accepted": 1202,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 198,
+        "accepted": 2
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 12,
+        "refractory": 184,
+        "accepted": 4
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 6
+     },
+     "slope": {
+      "accepted": {
+       "mean": 6.31,
+       "low": 6.245,
+       "high": 6.375,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.31,
+       "low": 6.245,
+       "high": 6.375,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.69,
+       "low": 2.625,
+       "high": 2.755,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 200,
+       "small prominence": 0,
+       "threshold not reached": 138,
+       "refractory": 200,
+       "accepted": 1262,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.08387221674883705,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 138,
+        "accepted": 62
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "below -40 mV": 200
+       }
+      },
+      "traces_with_changed_count": 43
+     }
+    },
+    "B": {
+     "candidates": {
+      "mean": 9.0,
+      "low": 9.0,
+      "high": 9.0,
+      "traces": 200
+     },
+     "shared": {
+      "mean": 5.3,
+      "low": 5.235,
+      "high": 5.37,
+      "traces": 200
+     },
+     "voltage_minus_slope_ms": {
+      "median": 0.3793785938555061,
+      "q05": 0.3223627864329295,
+      "q95": 0.4913840470705459,
+      "pairs": 1060
+     },
+     "voltage": {
+      "accepted": {
+       "mean": 6.01,
+       "low": 6.0,
+       "high": 6.025,
+       "traces": 200
+      },
+      "found": {
+       "mean": 6.01,
+       "low": 6.0,
+       "high": 6.025,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 2.99,
+       "low": 2.975,
+       "high": 3.0,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 414,
+       "refractory": 184,
+       "accepted": 1202,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.15965319251338883,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "threshold not reached": 198,
+        "accepted": 2
+       },
+       "broad": {
+        "accepted": 200
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "threshold not reached": 4,
+        "accepted": 196
+       },
+       "close pair 2": {
+        "threshold not reached": 12,
+        "refractory": 184,
+        "accepted": 4
+       },
+       "weak": {
+        "threshold not reached": 200
+       }
+      },
+      "traces_with_changed_count": 6
+     },
+     "slope": {
+      "accepted": {
+       "mean": 7.31,
+       "low": 7.245,
+       "high": 7.375,
+       "traces": 200
+      },
+      "found": {
+       "mean": 7.31,
+       "low": 7.245,
+       "high": 7.375,
+       "traces": 200
+      },
+      "missed": {
+       "mean": 1.69,
+       "low": 1.625,
+       "high": 1.755,
+       "traces": 200
+      },
+      "extra": {
+       "mean": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "traces": 200
+      },
+      "classes": {
+       "below -40 mV": 0,
+       "small prominence": 0,
+       "threshold not reached": 138,
+       "refractory": 200,
+       "accepted": 1462,
+       "not in the frozen list": 0
+      },
+      "largest_peak_error_ms": 0.08387221674883705,
+      "events": {
+       "regular": {
+        "accepted": 200
+       },
+       "small and fast": {
+        "accepted": 200
+       },
+       "broad": {
+        "threshold not reached": 138,
+        "accepted": 62
+       },
+       "second": {
+        "accepted": 200
+       },
+       "burst 1": {
+        "accepted": 200
+       },
+       "burst 2": {
+        "accepted": 200
+       },
+       "close pair 1": {
+        "accepted": 200
+       },
+       "close pair 2": {
+        "refractory": 200
+       },
+       "weak": {
+        "accepted": 200
+       }
+      },
+      "traces_with_changed_count": 41
+     }
+    }
+   }
+  },
+  "offsets": {
+   "-30": {
+    "A": {
+     "voltage": {
+      "mean": 2.65,
+      "low": 2.52,
+      "high": 2.785,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 5.095,
+      "low": 5.05,
+      "high": 5.140124999999999,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 2.65,
+      "low": 2.52,
+      "high": 2.785,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 2.65,
+      "low": 2.52,
+      "high": 2.785,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "-25": {
+    "A": {
+     "voltage": {
+      "mean": 3.45,
+      "low": 3.334875,
+      "high": 3.57,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 5.145,
+      "low": 5.1,
+      "high": 5.195,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 3.45,
+      "low": 3.334875,
+      "high": 3.57,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 3.45,
+      "low": 3.334875,
+      "high": 3.57,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "-20": {
+    "A": {
+     "voltage": {
+      "mean": 4.43,
+      "low": 4.295,
+      "high": 4.56,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 5.31,
+      "low": 5.245,
+      "high": 5.38,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 4.43,
+      "low": 4.295,
+      "high": 4.56,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 4.43,
+      "low": 4.295,
+      "high": 4.56,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "-15": {
+    "A": {
+     "voltage": {
+      "mean": 5.31,
+      "low": 5.205,
+      "high": 5.41,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 5.72,
+      "low": 5.645,
+      "high": 5.795,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 5.31,
+      "low": 5.205,
+      "high": 5.41,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 5.31,
+      "low": 5.205,
+      "high": 5.41,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "-10": {
+    "A": {
+     "voltage": {
+      "mean": 5.835,
+      "low": 5.775,
+      "high": 5.89,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.03,
+      "low": 5.97,
+      "high": 6.09,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 5.835,
+      "low": 5.775,
+      "high": 5.89,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 5.835,
+      "low": 5.775,
+      "high": 5.89,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "-5": {
+    "A": {
+     "voltage": {
+      "mean": 5.97,
+      "low": 5.945,
+      "high": 5.99,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.105,
+      "low": 6.065,
+      "high": 6.15,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 5.97,
+      "low": 5.945,
+      "high": 5.99,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 5.97,
+      "low": 5.945,
+      "high": 5.99,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "0": {
+    "A": {
+     "voltage": {
+      "mean": 6.04,
+      "low": 6.015,
+      "high": 6.07,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 6.04,
+      "low": 6.015,
+      "high": 6.07,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 6.04,
+      "low": 6.015,
+      "high": 6.07,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "5": {
+    "A": {
+     "voltage": {
+      "mean": 6.205,
+      "low": 6.15,
+      "high": 6.265,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.65,
+      "low": 6.57,
+      "high": 6.73,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 6.205,
+      "low": 6.15,
+      "high": 6.265,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 6.205,
+      "low": 6.15,
+      "high": 6.265,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "10": {
+    "A": {
+     "voltage": {
+      "mean": 6.615,
+      "low": 6.55,
+      "high": 6.685,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 6.615,
+      "low": 6.55,
+      "high": 6.685,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 6.615,
+      "low": 6.55,
+      "high": 6.685,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "15": {
+    "A": {
+     "voltage": {
+      "mean": 6.925,
+      "low": 6.885,
+      "high": 6.96,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 6.925,
+      "low": 6.885,
+      "high": 6.96,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 6.925,
+      "low": 6.885,
+      "high": 6.96,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "20": {
+    "A": {
+     "voltage": {
+      "mean": 7.0,
+      "low": 7.0,
+      "high": 7.0,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 7.0,
+      "low": 7.0,
+      "high": 7.0,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 7.0,
+      "low": 7.0,
+      "high": 7.0,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "25": {
+    "A": {
+     "voltage": {
+      "mean": 6.935,
+      "low": 6.895,
+      "high": 6.97,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 6.935,
+      "low": 6.895,
+      "high": 6.97,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 6.935,
+      "low": 6.895,
+      "high": 6.97,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   },
+   "30": {
+    "A": {
+     "voltage": {
+      "mean": 7.195,
+      "low": 7.099875,
+      "high": 7.29,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "B": {
+     "voltage": {
+      "mean": 7.195,
+      "low": 7.099875,
+      "high": 7.29,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 7.105,
+      "low": 7.065,
+      "high": 7.15,
+      "traces": 200
+     }
+    },
+    "frozen": {
+     "voltage": {
+      "mean": 6.66,
+      "low": 6.59,
+      "high": 6.73,
+      "traces": 200
+     },
+     "slope": {
+      "mean": 6.115,
+      "low": 6.07,
+      "high": 6.165,
+      "traces": 200
+     }
+    }
+   }
+  },
+  "added_by_15_mV": {
+   "A": {
+    "voltage": {
+     "mean": 0.885,
+     "low": 0.84,
+     "high": 0.93,
+     "traces": 200
+    },
+    "slope": {
+     "mean": 0.99,
+     "low": 0.975,
+     "high": 1.0,
+     "traces": 200
+    }
+   },
+   "B": {
+    "voltage": {
+     "mean": 0.885,
+     "low": 0.84,
+     "high": 0.93,
+     "traces": 200
+    },
+    "slope": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "traces": 200
+    }
+   },
+   "frozen": {
+    "voltage": {
+     "mean": 0.885,
+     "low": 0.84,
+     "high": 0.93,
+     "traces": 200
+    },
+    "slope": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "traces": 200
+    }
+   }
+  },
+  "slope_added_by_15_mV_against_weak_height_mV": {
+   "10": {
+    "A": {
+     "mean": 0.01,
+     "low": 0.0,
+     "high": 0.025,
+     "traces": 200
+    },
+    "B": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "traces": 200
+    }
+   },
+   "15": {
+    "A": {
+     "mean": 0.945,
+     "low": 0.91,
+     "high": 0.975,
+     "traces": 200
+    },
+    "B": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "traces": 200
+    }
+   },
+   "21": {
+    "A": {
+     "mean": 0.99,
+     "low": 0.975,
+     "high": 1.0,
+     "traces": 200
+    },
+    "B": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "traces": 200
+    }
+   },
+   "27": {
+    "A": {
+     "mean": 0.35,
+     "low": 0.28,
+     "high": 0.415,
+     "traces": 200
+    },
+    "B": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "traces": 200
+    }
+   },
+   "35": {
+    "A": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "traces": 200
+    },
+    "B": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "traces": 200
+    }
+   }
+  },
+  "A_minus_B_added_slope": {
+   "mean": 0.99,
+   "low": 0.975,
+   "high": 1.0,
+   "traces": 200
+  },
+  "origin_of_change_at_15_mV": {
+   "A": {
+    "voltage": {
+     "small and fast: threshold not reached -> accepted": 177,
+     "close pair 1: threshold not reached -> accepted": 4,
+     "close pair 2: accepted -> refractory": 4
+    },
+    "slope": {
+     "weak: below -40 mV -> accepted": 198
+    }
+   },
+   "B": {
+    "voltage": {
+     "small and fast: threshold not reached -> accepted": 177,
+     "close pair 1: threshold not reached -> accepted": 4,
+     "close pair 2: accepted -> refractory": 4
+    },
+    "slope": {}
+   },
+   "frozen": {
+    "voltage": {
+     "small and fast: threshold not reached -> accepted": 177,
+     "close pair 1: threshold not reached -> accepted": 4,
+     "close pair 2: accepted -> refractory": 4
+    },
+    "slope": {}
+   }
+  },
+  "trace_offset_pairs": 2400,
+  "pairs_with_changed_slope_events": {
+   "A": 1748,
+   "B": 0,
+   "frozen": 0
+  },
+  "largest_derivative_change_mV_per_ms": 1.7053025658242404e-12,
+  "largest_slope_onset_change_ms": 4.263256414560601e-14
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "study": "P046",
+ "time_unit": "ms",
+ "base_formula": "t, v0, epoch, truth = origins.planted(seed, weak=weak_mV). v = gain*(v0 + sum of the listed components) + offset; offsets and gains are applied as in factors.altered (before smoothing).",
+ "candidate_rules": [
+  "gate-global",
+  "gate-local",
+  "gate-off-global",
+  "gate-off-local"
+ ],
+ "candidate_rule_note": "The four crossed rules of factors.py at their frozen values, matched by meaning if names differ.",
+ "sensitivity": {
+  "gate_mV": [
+   -44.5,
+   -36.5
+  ],
+  "prominence_half_window_ms": [
+   2.3,
+   8.5
+  ],
+  "note": "Added one at a time to the frozen gate and window; onset thresholds unchanged."
+ },
+ "match_ms": 0.5,
+ "conditions": [
+  {
+   "id": "C1",
+   "role": "easy control: weak event far above the gate, small changes",
+   "weak_mV": 47,
+   "variants": [
+    {
+     "offset_mV": 0,
+     "gain": 1
+    },
+    {
+     "offset_mV": 7,
+     "gain": 1
+    },
+    {
+     "offset_mV": -8,
+     "gain": 1
+    }
+   ],
+   "components": []
+  },
+  {
+   "id": "C2",
+   "role": "borderline: weak event near the gate",
+   "weak_mV": 18.6,
+   "variants": [
+    {
+     "offset_mV": 0,
+     "gain": 1
+    },
+    {
+     "offset_mV": 8,
+     "gain": 1
+    },
+    {
+     "offset_mV": -11,
+     "gain": 1
+    },
+    {
+     "offset_mV": 13.5,
+     "gain": 1
+    }
+   ],
+   "components": []
+  },
+  {
+   "id": "C3",
+   "role": "depolarised plateau and broad hump: gate protection and prominence window exercised",
+   "weak_mV": 23.5,
+   "variants": [
+    {
+     "offset_mV": 0,
+     "gain": 1
+    },
+    {
+     "offset_mV": -9,
+     "gain": 1
+    },
+    {
+     "offset_mV": 9,
+     "gain": 1
+    }
+   ],
+   "components": [
+    {
+     "kind": "plateau",
+     "formula": "add A*0.5*(tanh((t-start)/tau)-tanh((t-stop)/tau))",
+     "times_ms": null,
+     "parameters": {
+      "A_mV": 16.5,
+      "start": 33.0,
+      "stop": 104.0,
+      "tau": 1.2
+     }
+    },
+    {
+     "kind": "hump",
+     "formula": "add A*exp(-0.5*((t-centre)/s)^2)",
+     "times_ms": null,
+     "parameters": {
+      "A_mV": 19.0,
+      "centre": 81.0,
+      "s": 4.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "role": "blinded artifact: biphasic stimulus-like pulses",
+   "weak_mV": 22.5,
+   "variants": [
+    {
+     "offset_mV": 0,
+     "gain": 1
+    },
+    {
+     "offset_mV": 12,
+     "gain": 1
+    }
+   ],
+   "components": [
+    {
+     "kind": "biphasic",
+     "formula": "at each time t0: add +A on [t0,t0+w) and -A on [t0+w,t0+2w)",
+     "times_ms": [
+      28.7,
+      47.4,
+      62.3,
+      82.8,
+      104.6
+     ],
+     "parameters": {
+      "A_mV": 29.0,
+      "w": 0.1
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "role": "blinded artifact: fast rise with exponential decay, spike-like",
+   "weak_mV": 22.5,
+   "variants": [
+    {
+     "offset_mV": 0,
+     "gain": 1
+    },
+    {
+     "offset_mV": 12,
+     "gain": 1
+    },
+    {
+     "offset_mV": -12,
+     "gain": 1
+    }
+   ],
+   "components": [
+    {
+     "kind": "exponential",
+     "formula": "at each time t0: add A*(1-exp(-(t-t0)/tr))*exp(-(t-t0)/td) for t>=t0",
+     "times_ms": [
+      28.7,
+      47.4,
+      62.3,
+      82.8,
+      104.6
+     ],
+     "parameters": {
+      "A_mV": 44.0,
+      "tr": 0.09,
+      "td": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "role": "reversal: hyperpolarised recording with tall brief rectangles, the gate may lose events and keep artifacts",
+   "weak_mV": 26,
+   "variants": [
+    {
+     "offset_mV": -13.5,
+     "gain": 1
+    },
+    {
+     "offset_mV": 0,
+     "gain": 1
+    },
+    {
+     "offset_mV": 6,
+     "gain": 1
+    }
+   ],
+   "components": [
+    {
+     "kind": "rectangle",
+     "formula": "at each time t0: add A on [t0,t0+w)",
+     "times_ms": [
+      28.7,
+      47.4,
+      62.3,
+      82.8,
+      104.6
+     ],
+     "parameters": {
+      "A_mV": 33.0,
+      "w": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "id": "C7",
+   "role": "may vanish: gain error with periodic pickup and extra noise",
+   "weak_mV": 21.8,
+   "variants": [
+    {
+     "offset_mV": 0,
+     "gain": 0.83
+    },
+    {
+     "offset_mV": 0,
+     "gain": 1.17
+    },
+    {
+     "offset_mV": 8,
+     "gain": 0.83
+    }
+   ],
+   "components": [
+    {
+     "kind": "sinusoid",
+     "formula": "add A*sin(2*pi*f*t/1000+theta), theta = uniform(0,2*pi) from default_rng([seed,1])",
+     "times_ms": null,
+     "parameters": {
+      "A_mV": 3.4,
+      "f_Hz": 170.0
+     }
+    },
+    {
+     "kind": "noise",
+     "formula": "add s*e, e~N(0,1) per sample from default_rng([seed,2])",
+     "times_ms": null,
+     "parameters": {
+      "s_mV": 0.55
+     }
+    }
+   ]
+  }
+ ],
+ "seeds": [
+  317934,
+  326498,
+  328078,
+  329674,
+  338514,
+  349140,
+  376483,
+  400821,
+  403782,
+  411868,
+  414529,
+  421134,
+  424255,
+  426427,
+  434800,
+  438237,
+  443140,
+  444037,
+  456406,
+  467180,
+  473770,
+  477947,
+  486708,
+  499034,
+  502761,
+  527220,
+  530614,
+  532166,
+  533115,
+  546033,
+  548619,
+  552918,
+  556428,
+  582261,
+  583349,
+  587085,
+  590624,
+  592312,
+  618046,
+  628595,
+  642842,
+  670142,
+  678919,
+  698685,
+  706967,
+  711928,
+  735880,
+  786509,
+  804841,
+  838433,
+  843241,
+  846523,
+  877860,
+  878759,
+  887785,
+  889907,
+  893524,
+  901677,
+  923424,
+  929369,
+  942714,
+  976976,
+  982053,
+  993318
+ ],
+ "second_cell": {
+  "available": false,
+  "note": "Only one recorded mouse cell is in the repository material; this settings file serves the synthetic-suite alternative of the Phase 4 test."
+ },
+ "units": {
+  "weak_mV": "mV above rest",
+  "offset_mV": "mV",
+  "gain": "factor about 0 mV",
+  "A_mV": "mV",
+  "s_mV": "mV",
+  "s": "ms",
+  "w": "ms",
+  "tr": "ms",
+  "td": "ms",
+  "tau": "ms",
+  "start": "ms",
+  "stop": "ms",
+  "centre": "ms",
+  "times_ms": "ms",
+  "f_Hz": "Hz",
+  "gate_mV": "mV",
+  "prominence_half_window_ms": "ms",
+  "match_ms": "ms"
+ },
+ "reasons": "Synthetic artifact suite with unused weak-event heights, offsets and gains, artifact shapes not used before, a depolarised background that stresses the gate and the prominence window, and cases where the gate advantage may reverse or vanish."
+}

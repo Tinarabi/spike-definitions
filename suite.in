@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which step changed the spike count? Artifact suite</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c2733;--mute:#5a6673;--line:#d5dae0;--retained:#006d6e;--moved:#7a5195;--replaced:#b26b00;--lost:#b3261e;--added:#1f5fbf}
+@media(prefers-color-scheme:dark){:root{--bg:#14181d;--fg:#e8ecf0;--mute:#a7b2bd;--line:#39424c;--retained:#4fd0c4;--moved:#c4a0e0;--replaced:#f0b252;--lost:#ff8a7e;--added:#8ab8ff}}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1100px;padding:16px;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,sans-serif}
+h1{font-size:1.45rem;margin:.2em 0}h2{font-size:1.1rem;margin:1.4em 0 .4em}.tag{display:inline-block;border:1px solid var(--fg);border-radius:4px;padding:0 6px;font-size:.85rem}
+form{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}label{display:grid;font-size:.85rem;color:var(--mute);min-width:0}
+select,button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:6px;width:100%;min-width:0}
+button{width:auto;cursor:pointer}:focus-visible{outline:3px solid var(--added);outline-offset:1px}
+svg{display:block;width:100%;height:auto;overflow:hidden}svg text{fill:var(--mute);font-size:13px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;font-size:.9rem;width:100%}td,th{border-bottom:1px solid var(--line);padding:4px 6px;text-align:right}td:first-child,th:first-child{text-align:left}
+@media(max-width:480px){table{font-size:.72rem}td,th{padding:3px 2px}}
+.sel{background:color-mix(in srgb,var(--added) 18%,transparent)}.key span{margin-right:12px;white-space:nowrap}#why{border-left:4px solid var(--added);padding:4px 10px}p{max-width:75ch}
+</style></head><body>
+<p class="tag">Simulated data. No recording is shown on this page.</p>
+<h1>Which step changed the spike count?</h1>
+<noscript><p>This page needs JavaScript. The main result is in <a href="tradeoff.png">this figure</a>.</p></noscript>
+<p>Intracellular voltage traces with planted events and inserted waveforms. Pick a condition and change one step at a time. The page recomputes candidates and onsets from the smoothed trace.</p>
+<form id="f">
+<label>Condition<select id="c"></select></label><label>Trace seed<select id="s"></select></label>
+<label>Offset and gain<select id="v"></select></label><label>Height gate<select id="g"></select></label>
+<label>Prominence window<select id="w"></select></label><label>Onset rule<select id="k"><option value="slope">slope 30 mV/ms</option><option value="voltage">voltage −15 mV</option></select></label>
+<label>Compare with<select id="r"><option value="self">same trace, offset 0, gain 1</option><option value="clean">no inserted waveform, offset 0</option><option value="fixed">same, candidates held fixed</option><option value="rules">changed trace, no gate, whole record</option></select></label>
+<label>Reset<button type="reset">Start again</button></label>
+</form>
+<p id="role"></p>
+<p id="sum" aria-live="polite"></p>
+<h2>Events before and after</h2>
+<p class="key" id="key"></p>
+<svg id="strip" viewBox="0 0 700 270" role="img" aria-label="Trace with accepted, added, lost and replaced events"></svg>
+<h2>Selected peak</h2>
+<form id="p"><label>Peak (arrow keys step through)<select id="e"></select></label><label>Export<button type="button" id="save">Save this row</button></label></form>
+<p id="why" aria-live="polite"></p>
+<svg id="zoomv" viewBox="0 0 700 200" role="img" aria-label="Voltage around the selected peak"></svg>
+<svg id="zoomd" viewBox="0 0 700 200" role="img" aria-label="Slope around the selected peak"></svg>
+<h2 id="th"></h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Counts table, scrolls sideways"><table id="t"></table></div>
+<p class="key">Counts over all traces of the condition. Found means matched to a planted event. An artifact is an accepted event inside an inserted rectangle, pulse or control plateau and matched to no planted event; extras from a background shift, hump or noise count as other.</p>
+<p>With the first three comparisons the reference uses the same gate and window, so they show what the offset or waveform changed. To see what the gate and window themselves add or lose, compare with no gate over the whole record.</p>
+<p>Limits: the fraction of events affected depends on where the waveforms were put. Both windows giving the same list in the suite leaves the window untested there. Traces are not cells or animals.</p>
+<script>
+CORE
+const D = DATA;
+const $ = id => document.getElementById(id), num = s => s === 'off' || s === 'whole' ? null : +s;
+const KINDS = {retained: 'circle', moved: 'square', replaced: 'diamond', lost: 'cross', added: 'plus'};
+const fill = (el, items) => el.replaceChildren(...items.map(([v, label]) => new Option(label, v)));
+let state;
+
+function mark(x, y, kind, big) {
+  const c = `var(--${kind})`, r = big ? 7 : 5, a = `stroke="${c}" stroke-width="2.2" fill="none"`;
+  if (kind === 'retained') return `<circle cx="${x}" cy="${y}" r="${r}" ${a}/>`;
+  if (kind === 'moved') return `<rect x="${x - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" ${a}/>`;
+  if (kind === 'replaced') return `<path d="M${x} ${y - r - 1}L${x + r + 1} ${y}L${x} ${y + r + 1}L${x - r - 1} ${y}Z" ${a}/>`;
+  if (kind === 'lost') return `<path d="M${x - r} ${y - r}l${2 * r} ${2 * r}M${x - r} ${y + r}l${2 * r} ${-2 * r}" ${a}/>`;
+  return `<path d="M${x - r - 1} ${y}h${2 * r + 2}M${x} ${y - r - 1}v${2 * r + 2}" ${a}/>`;
+}
+
+function axes(id, x0, x1, y0, y1, h, xstep, ystep, unit) {
+  // Drawn at the shown width, so that labels keep their size on narrow screens.
+  const W = Math.max(260, $(id).clientWidth), right = W - 12;
+  $(id).setAttribute('viewBox', `0 0 ${W} ${h}`);
+  if ((x1 - x0) / xstep > W / 60) xstep *= 2;
+  const X = t => 48 + (t - x0) / (x1 - x0) * (right - 48), Y = v => 10 + (y1 - v) / (y1 - y0) * (h - 34);
+  let s = '';
+  for (let v = Math.ceil(y0 / ystep) * ystep; v <= y1; v += ystep)
+    s += `<path d="M48 ${Y(v)}H${right}" stroke="var(--line)"/><text x="44" y="${Y(v) + 4}" text-anchor="end">${v}</text>`;
+  for (let t = Math.ceil(x0 / xstep) * xstep; t <= x1; t += xstep)
+    s += `<text x="${X(t)}" y="${h - 18}" text-anchor="middle">${t}</text>`;
+  s += `<text x="${right}" y="${h - 3}" text-anchor="end">time (ms)</text><text x="52" y="20">${unit}</text>`;
+  return {X, Y, s, right};
+}
+
+function path(a, X, Y, from, to, colour) {
+  let d = '';
+  for (let i = Math.max(0, from); i <= Math.min(a.length - 1, to); i++) d += `${d ? 'L' : 'M'}${X(i * DT).toFixed(1)} ${Y(a[i]).toFixed(1)}`;
+  return `<path d="${d}" fill="none" stroke="${colour}" stroke-width="1.2"/>`;
+}
+
+const level = (A, v, x0, x1, colour, label, dash) =>
+  `<path d="M48 ${A.Y(v)}H${A.right}" stroke="${colour}" stroke-dasharray="${dash}" stroke-width="1.5"/><text x="${A.right - 4}" y="${A.Y(v) - 4}" text-anchor="end" style="fill:${colour}">${label}</text>`;
+
+function compute() {
+  const c = D.conditions[$('c').value], tr = c.traces[$('s').value], [offset, gain] = c.variants[$('v').value];
+  const gate = num($('g').value), half = num($('w').value), key = $('k').value, ref = $('r').value;
+  const before = ref === 'rules' ? detect(tr.y, offset, gain, null, null, key)
+    : detect(ref === 'clean' ? tr.clean : tr.y, 0, 1, gate, half, key);
+  const after = detect(tr.y, offset, gain, gate, half, key, ref === 'fixed' ? before.y : undefined);
+  return {c, tr, offset, gain, gate, half, key, ref, before, after, moves: compare(before.rows, after.rows, D.match_ms)};
+}
+
+function listPeaks(keep) {
+  const q = state, seen = new Map();
+  for (const run of [q.before, q.after]) {
+    const shown = new Set(run.rows.map(r => r.sample));
+    for (const i of run.peaks) if (i * DT >= 13 && i * DT < 110 && (shown.has(i) || prominence(run.y, i, null) >= POOL)) shown.add(i);
+    shown.forEach(i => seen.set(i, true));
+  }
+  q.list = [...seen.keys()].sort((a, b) => a - b);
+  fill($('e'), q.list.map(i => [i, `${(i * DT).toFixed(3)} ms, ${change(i) || reason(q.after, i, q.gate, q.half)}`]));
+  const first = q.moves.find(m => m[0] !== 'retained') || q.moves[0];
+  const start = first ? (first[2] || first[1]).sample : q.list[0];
+  $('e').value = q.list.includes(keep) ? keep : start;
+}
+
+function change(i) {
+  const m = state.moves.find(m => (m[2] && m[2].sample === i) || (m[1] && m[1].sample === i));
+  return m ? m[0] : '';
+}
+
+function strip() {
+  const q = state, ys = q.after.y.concat(q.before.y), lo = Math.floor(Math.min(...ys) / 10) * 10, hi = Math.ceil(Math.max(...ys) / 10) * 10 + 10;
+  const A = axes('strip', 13, 110, lo, hi, 270, 10, 20, 'mV');
+  let s = A.s + path(q.before.y, A.X, A.Y, 520, 4400, 'var(--line)') + path(q.after.y, A.X, A.Y, 520, 4400, 'var(--fg)');
+  if (q.gate !== null) s += level(A, q.gate, 13, 110, 'var(--lost)', `gate ${q.gate}`, '7 4');
+  const sel = +$('e').value;
+  s += `<path d="M${A.X(sel * DT)} 10V236" stroke="var(--added)" stroke-width="6" opacity=".25"/>`;
+  for (const [kind, p, r] of q.moves) {
+    const row = r || p, run = r ? q.after : q.before;
+    s += mark(A.X(row.t), A.Y(run.y[row.sample]), kind);
+  }
+  $('strip').innerHTML = s;
+}
+
+function zoom() {
+  const q = state, i = +$('e').value, run = q.after, from = i - 160, to = i + 80;
+  const x0 = from * DT, x1 = to * DT, seg = a => a.slice(Math.max(0, from), to + 1);
+  const vlo = Math.floor(Math.min(...seg(run.y), -45) / 20) * 20, vhi = Math.ceil(Math.max(...seg(run.y), -10) / 20) * 20 + 20;
+  const row = run.rows.find(r => r.sample === i);
+  for (const [id, data, lo, hi, step, unit, kind] of [['zoomv', run.y, vlo, vhi, 20, 'mV', 'voltage'],
+      ['zoomd', run.dv, -200, 300, 100, 'mV/ms', 'slope']]) {
+    const A = axes(id, x0, x1, lo, Math.max(hi, Math.ceil(Math.max(...seg(data)) / step) * step), 200, 1, step, unit);
+    let s = A.s + path(data, A.X, A.Y, from, to, 'var(--fg)');
+    s += level(A, LIMITS[kind], x0, x1, 'var(--retained)', `${kind} onset ${LIMITS[kind]}`, '2 3');
+    if (kind === 'voltage' && q.gate !== null) s += level(A, q.gate, x0, x1, 'var(--lost)', `gate ${q.gate}`, '7 4');
+    s += `<path d="M${A.X(i * DT)} 10V166" stroke="var(--added)" opacity=".6"/>`;
+    if (q.key === kind && row && row.onset !== null) s += mark(A.X(row.onset), A.Y(LIMITS[kind]), 'added', true);
+    $(id).innerHTML = s;
+  }
+  const state_ = reason(run, i, q.gate, q.half), ch = change(i);
+  const detail = {'accepted': 'the onset threshold is crossed and no earlier event is within 1.5 ms',
+    'below gate': `the smoothed peak, ${run.y[i].toFixed(2)} mV, is under the ${q.gate} mV gate`,
+    'small prominence': `it stands ${prominence(run.y, i, q.half).toFixed(2)} mV above its surroundings, less than 12 mV`,
+    'threshold not reached': `no upward crossing of the ${q.key} threshold in the search window before the peak`,
+    'refractory': 'an accepted event lies less than 1.5 ms earlier',
+    'not a candidate of the fixed list': 'the candidate list was fixed before the change'}[state_];
+  $('why').textContent = `Peak at ${(i * DT).toFixed(3)} ms after the change: ${state_}. ${detail[0].toUpperCase()}${detail.slice(1)}.` +
+    (row && row.onset !== null ? ` Onset ${row.onset.toFixed(4)} ms.` : '') + (ch ? ` Compared with the reference: ${ch}.` : '');
+  q.exported = {source: 'simulated', condition: q.c.id, seed: q.tr.seed, offset_mV: q.offset, gain: q.gain, gate_mV: q.gate,
+    half_window_ms: q.half, onset_rule: q.key, reference: q.ref, peak_ms: +(i * DT).toFixed(3), peak_mV: +run.y[i].toFixed(4),
+    state: state_, onset_ms: row && row.onset !== null ? +row.onset.toFixed(6) : null, change: ch || null};
+}
+
+function table() {
+  const q = state, all = D.totals[q.c.id], name = v => `offset ${v[0] >= 0 ? '+' : ''}${v[0]} gain ${v[1]}`;
+  const vn = name(q.c.variants[$('v').value]);
+  $('th').textContent = `All traces of ${q.c.id}: ${$('k').options[$('k').selectedIndex].text}, window ${$('w').value}`;
+  let s = `<tr><th>mV, gain</th><th>Gate</th><th>Acc.</th><th>Found /${all.planted}</th><th>Artif.</th><th>Other</th></tr>`;
+  for (const v of q.c.variants) for (const g of ['off', '-44.5', '-40', '-36.5']) {
+    const r = all[`${name(v)}|gate ${g}|window ${$('w').value}|${q.key}`];
+    s += `<tr${name(v) === vn && g === $('g').value ? ' class="sel"' : ''}><td>${v[0]}, ×${v[1]}</td><td>${g}</td>${r.map(x => `<td>${x}</td>`).join('')}</tr>`;
+  }
+  $('t').innerHTML = s;
+}
+
+function draw() { strip(); zoom(); }
+
+function update(event) {
+  const id = event && event.target.id;
+  if (id === 'c') {
+    const c = D.conditions[$('c').value];
+    fill($('s'), c.traces.map((t, i) => [i, t.seed]));
+    fill($('v'), c.variants.map((v, i) => [i, `${v[0]} mV, ×${v[1]}`]));
+    $('v').value = c.variants.length > 1 ? 1 : 0;
+  }
+  const keep = +$('e').value;
+  state = compute();
+  $('role').textContent = `${state.c.id}. ${state.c.note} Ninth planted event ${state.c.weak_mV} mV above rest.`;
+  const n = {retained: 0, moved: 0, replaced: 0, lost: 0, added: 0};
+  state.moves.forEach(m => n[m[0]]++);
+  $('sum').textContent = `This trace: ${state.after.rows.filter(r => r.state === 'accepted').length} accepted; ` +
+    Object.entries(n).map(([k, v]) => `${v} ${k}`).join(', ') + '.';
+  listPeaks(keep);
+  draw();
+  table();
+}
+
+function start() {
+  fill($('c'), D.conditions.map((c, i) => [i, c.id]));
+  fill($('g'), [['off', 'off'], ['-44.5', '−44.5 mV'], ['-40', '−40 mV'], ['-36.5', '−36.5 mV']]);
+  fill($('w'), [['whole', 'whole record'], ['2.3', '±2.3 ms'], ['5', '±5 ms'], ['8.5', '±8.5 ms']]);
+  $('c').value = D.conditions.findIndex(c => c.id === 'C6');
+  $('g').value = '-40'; $('w').value = 'whole'; $('k').value = 'slope'; $('r').value = 'self';
+  update({target: {id: 'c'}});
+  $('v').value = D.conditions[$('c').value].variants.findIndex(v => v[0] < 0); $('e').value = ''; state = compute();
+  update();
+}
+
+$('key').innerHTML = Object.keys(KINDS).map(k => `<span><svg viewBox="0 0 20 20" style="display:inline;width:16px;height:16px;vertical-align:-2px">${mark(10, 10, k)}</svg> ${k}</span>`).join(' ') +
+  ' <span>black: changed trace</span> <span>grey: reference</span>';
+
+$('f').addEventListener('change', update);
+$('f').addEventListener('reset', () => setTimeout(() => { $('e').innerHTML = ''; start(); }));
+$('e').addEventListener('change', draw);
+$('p').addEventListener('submit', e => e.preventDefault());
+$('save').addEventListener('click', () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(state.exported, null, 1)], {type: 'application/json'}));
+  a.download = 'event.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+addEventListener('resize', draw);
+start();
+</script></body></html>

@@ -1,0 +1,5 @@
+gain,rule,lost,added,replaced,accepted,accepted_at_unit_gain
+0.83,no gate,28,0,0,449,477
+0.83,with gate,28,50,0,444,422
+1.17,no gate,0,21,0,498,477
+1.17,with gate,10,21,0,433,422

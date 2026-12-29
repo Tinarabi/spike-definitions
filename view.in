@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counting the same spike</title>
+<style>
+body{max-width:950px;margin:2em auto;padding:0 12px;color:#263f5a;font:17px/1.5 system-ui}
+h1{font:2em Georgia}button,select{font:inherit;padding:.45em;background:white;color:#006d6e;border:1px solid}
+figure{margin:1em 0;overflow:auto}img{width:100%;min-width:685px}table{border-collapse:collapse;width:100%;text-align:left}
+td,th{border-bottom:1px solid #d5dadd;padding:6px}tr.dispute{background:#f7debd}a{color:#006d6e}
+</style>
+<h1>Counting the same spike</h1>
+<p>Choose thresholds for sweep 2. Compare the first disputed peak or the first shared one if both rules agree. The zoom follows the peach strip.</p>
+<label>Voltage (mV) <select id="voltage"><option>−15</option><option>−28</option></select></label>
+<label>Slope (mV/ms) <select id="slope"><option>30</option><option>18</option></select></label>
+<button id="reset">Reset</button>
+<p aria-live="polite" id="stats"></p>
+<figure tabindex="0"><img id="image" src="compare0.png" alt="Simulated voltage and derivative with onset markers and a zoomed peak"></figure>
+<table><thead><tr><th>Peak (ms)</th><th>Voltage onset (ms)</th><th>Slope onset (ms)</th></tr></thead><tbody id="rows"></tbody></table>
+<p>Colored rows indicate disagreement. A dash means no accepted onset. Scroll sideways on narrow screens to see the zoom.</p>
+<a id="export" href="compare0.png" download>Save comparison</a> · <a href="results.json">Benchmark results</a>
+<script>
+const views=VIEWS
+const q=s=>document.querySelector(s)
+function draw(){
+ const i=q('#voltage').selectedIndex+2*q('#slope').selectedIndex,s=views[i]
+ q('#image').src=q('#export').href='compare'+i+'.png'
+ q('#stats').textContent='Voltage '+s.voltage.times_ms.length+' · slope '+s.slope.times_ms.length+' · shared '+s.agreement_ms.length
+ q('#rows').innerHTML=s.peaks.map(p=>`<tr class="${!!p.voltage!==!!p.slope?'dispute':''}"><td>${p.peak_ms.toFixed(2)}</td><td>${p.voltage?.onset_ms.toFixed(3)??'—'}</td><td>${p.slope?.onset_ms.toFixed(3)??'—'}</td></tr>`).join('')
+}
+q('#voltage').onchange=q('#slope').onchange=draw
+q('#reset').onclick=()=>{q('#voltage').selectedIndex=q('#slope').selectedIndex=0;draw()}
+draw()
+</script></html>

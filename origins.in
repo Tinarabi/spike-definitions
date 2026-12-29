@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Same slope, different spikes</title>
+<style>
+:root{--bg:#fff;--ink:#17283f;--soft:#56626f;--line:#d5dce3;--a:#00686a;--b:#a62f13;--band:#f6e6d6}
+@media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#e6ebf1;--soft:#a7b2be;--line:#33404e;--a:#62cccb;--b:#f39a80;--band:#33291f}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui;color:var(--ink);background:var(--bg);margin:0 auto;max-width:1080px;padding:20px 16px 40px}
+h1{line-height:1.2;margin:.3em 0}h2{font-size:1.2rem;margin:1.4em 0 .3em}p{max-width:74ch}.soft{color:var(--soft);font-size:.92rem}
+form{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end}label{font-size:.95rem}.s{flex:1 1 220px}
+select,button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;padding:.35em .5em;max-width:100%}select{display:block}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}input[type=range]{width:100%;accent-color:var(--a);display:block}output{font-variant-numeric:tabular-nums;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:10px}figure{margin:0}figcaption{font-weight:600;font-size:.95rem}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--soft);font-size:12.5px;paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:.6em}td,th{padding:.25em .8em;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left;padding-left:0}
+.a{color:var(--a);font-weight:600}.b{color:var(--b);font-weight:600}a{color:var(--a)}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}td,th{padding:.25em .3em;font-size:.86rem}}
+@media(max-width:360px){td,th{padding:.25em .16em;font-size:.76rem}}
+</style></head><body>
+<h1>Same slope, different spikes</h1>
+<p>A constant voltage offset does not change any slope. It can still change what a slope detector counts. Move the offset and see which step is responsible.</p>
+<form id="form">
+<label>Trace<select id="trace"></select></label>
+<label>How a peak becomes a candidate<select id="rule"><option value="A">Peak above −40 mV</option><option value="B">Prominence only, no fixed voltage</option><option value="frozen">Frozen at zero offset</option></select></label>
+<label class="s" for="offset">Added offset <output id="oo"></output><input type="range" id="offset" min="0" step="1"></label>
+<button type="reset" id="reset">Reset</button><button type="button" id="save">Save values</button>
+</form>
+<p id="source" class="soft"></p>
+<p id="cuts"></p>
+<figure><figcaption>Voltage in the analyzed window (mV)</figcaption><div id="over"></div></figure>
+<p class="soft">Dashed lines: the −40 mV level of the candidate gate, which the second candidate choice does not use, and the voltage rule’s onset threshold at −15 mV. Lower rows: one mark per peak. Filled means accepted, open means lost. <span class="a">V: voltage rule, −15 mV.</span> <span class="b">S: slope rule, 30 mV/ms.</span></p>
+<table><thead id="head"></thead><tbody id="rows" aria-live="polite"></tbody></table>
+<h2>Accepted before and after the offset</h2>
+<figure><figcaption>Before: no added offset. After: the offset chosen above. Same candidate choice.</figcaption><div id="strip"></div></figure>
+<p class="soft">Disc: accepted in both. Cross: accepted before only (lost). Square: accepted after only (added). The shaded column is the peak chosen below.</p>
+<p id="changes" aria-live="polite"></p>
+<h2>One peak, followed through both steps</h2>
+<form id="pick"><label class="s" for="event">Peak <output id="eo"></output><input type="range" id="event" min="0" step="1"></label></form>
+<div class="grid"><figure><figcaption>Voltage (mV)</figcaption><div id="volt"></div></figure><figure><figcaption>Slope (mV/ms)</figcaption><div id="slope"></div></figure></div>
+<p id="say" aria-live="polite"></p>
+<p class="soft">Shaded: the 3 ms searched for an onset. The search starts later if another candidate comes first. Outcomes are precomputed for every offset. Onsets are found on a trace smoothed by 0.06 ms, the voltage shown is unsmoothed. Agreement between two rules does not show that either is right. No person has labelled the mouse spikes.</p>
+<script>
+const D=/*VIEW*/null,$=i=>document.getElementById(i),C=['voltage','slope'],COL={voltage:'a',slope:'b'};
+const n=(v,d=2)=>v.toFixed(d).replace('-','−'),sg=v=>v>0?'+'+v:String(v).replace('-','−');
+let T,S,b,r,e;
+function plot(id,{x,y,xt,yt,xl,label,h,L=44,foot=0,body}){const w=Math.max(270,$(id).clientWidth||330),R=20,t=8,bt=h-36-foot,X=v=>L+(v-x[0])/(x[1]-x[0])*(w-L-R),Y=v=>bt-(v-y[0])/(y[1]-y[0])*(bt-t);
+ let s=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}"><defs><clipPath id="k${id}"><rect x="${L}" y="${t}" width="${w-L-R}" height="${bt-t}"/></clipPath></defs>`+body(X,Y,bt,t,true);
+ for(const v of yt)s+=`<path d="M${L} ${Y(v)}H${w-R}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${n(v,0)}</text>`;
+ for(const v of xt)s+=`<text x="${X(v)}" y="${h-20}" text-anchor="middle">${+v.toFixed(2)}</text>`;
+ $(id).innerHTML=s+`<text x="${w-R}" y="${h-4}" text-anchor="end">${xl}</text>`+body(X,Y,bt,t,false)+'</svg>'}
+const at=(k,i)=>{const s=S[i];return s?{state:s[k==='voltage'?0:2],onset:s[k==='voltage'?1:3]}:null};
+const ticks=(a,z)=>{const d=[.5,1,2,5,10,20,50,100,200,500].find(q=>(z-a)/q<=5),o=[];for(let v=Math.ceil(a/d)*d;v<=z+1e-9;v+=d)o.push(v);return o};
+const rule=(X,Y,v,x,c,t,dy=-5)=>`<path d="M${X(x[0])} ${Y(v)}H${X(x[1])}" stroke="var(--${c})" stroke-width="1.6" stroke-dasharray="6 4"/><text x="${X(x[1])-4}" y="${Y(v)+dy}" text-anchor="end" style="fill:var(--${c})">${t}</text>`;
+const GATE=-40,VOLTAGE=-15,SLOPE=30,SIGMA=.06;
+const gateText=()=>r==='A'?'gate −40 mV':r==='B'?'−40 mV, gate not in use':'gate −40 mV, at zero offset';
+const id=i=>(T.kind==='simulated'?'sim':'s')+T.label.match(/\d+$/)[0]+'-'+Math.round(T.events[i].peak_ms/T.step_ms);
+const took=(states,k,i)=>!!states[i]&&states[i][k==='voltage'?0:2]===D.classes.indexOf('accepted');
+function changes(){const before=T.states['0'][r];return Object.fromEntries(C.map(k=>{const q={retained:[],lost:[],added:[]};T.events.forEach((_,i)=>{const a=took(before,k,i),z=took(S,k,i);if(a||z)q[a&&z?'retained':a?'lost':'added'].push(i)});return[k,q]}))}
+function strip(x){const before=T.states['0'][r],E=T.events[e];
+ plot('strip',{x,y:[0,1],xt:ticks(...x),yt:[],xl:'time (ms)',h:150,L:78,label:'Accepted events before and after the offset, one row for each rule',body:(X,Y,B,t,u)=>{if(u)return`<rect x="${X(E.peak_ms)-5}" width="10" y="${t}" height="${B-t}" fill="var(--band)"/>`;
+  let s='';C.forEach((k,j)=>[[before,S,'before'],[S,before,'after']].forEach(([mine,other,when],h)=>{const y=t+13+(2*j+h)*25,c=`var(--${COL[k]})`;
+   s+=`<text x="4" y="${y+4}" style="fill:${c};font-weight:600">${k[0].toUpperCase()} ${when}</text><path d="M${X(x[0])} ${y}H${X(x[1])}" stroke="var(--line)"/>`;
+   T.events.forEach((q,i)=>{if(!took(mine,k,i))return;const a=X(q.peak_ms),same=took(other,k,i),m=same?`<circle cx="${a}" cy="${y}" r="4" fill="${c}"/>`:when==='before'?`<path d="M${a-5} ${y-5}l10 10m0 -10l-10 10" stroke="${c}" stroke-width="2.5" fill="none"/>`:`<rect x="${a-5}" y="${y-5}" width="10" height="10" fill="var(--bg)" stroke="${c}" stroke-width="2.5"/>`;
+    s+=`<g data-mark="${k}-${when}-${same?'retained':when==='before'?'lost':'added'}">${m}</g>`})}));return s}});
+ const c=changes(),name=a=>a.map(i=>`${id(i)} (${n(T.events[i].peak_ms)} ms)`);
+ $('changes').innerHTML=C.map(k=>{const q=c[k],list=a=>a.length?(a.length>6?name(a.slice(0,6)).join(', ')+` and ${a.length-6} more`:name(a).join(', ')):'none';return`<span class="${COL[k]}">${k==='voltage'?'Voltage':'Slope'} rule:</span> ${q.retained.length+q.lost.length} before, ${q.retained.length+q.added.length} after. Lost: ${list(q.lost)}. Added: ${list(q.added)}.`}).join('<br>')}
+function read(){T=D.traces[+$('trace').value];b=D.offsets[+$('offset').value];r=$('rule').value;S=T.states[String(b)][r];$('event').max=T.events.length-1;e=+$('event').value}
+function counts(){return Object.fromEntries(C.map(k=>[k,D.classes.map((_,c)=>S.filter((s,i)=>s&&at(k,i).state===c).length)]))}
+function draw(){read();const E=T.events[e],x=[T.epoch_ms[0],T.epoch_ms[1]],V=[-100,70],vt=[-80,-40,0,40],o=T.overview;
+ $('oo').textContent=sg(b)+' mV';$('offset').setAttribute('aria-valuetext',sg(b)+' millivolts');$('eo').textContent=`${e+1} of ${T.events.length}, at ${n(E.peak_ms)} ms, ID ${id(e)}`;$('cuts').innerHTML=`Candidate gate: ${r==='B'?'none for this choice (−40 mV is not applied)':r==='A'?'smoothed voltage at least −40 mV':'−40 mV, applied at zero offset only'}. <span class="a">Voltage onset threshold: −15 mV.</span> <span class="b">Slope onset threshold: 30 mV/ms.</span> Offline smoothing: Gaussian, 0.06 ms.`;$('event').setAttribute('aria-valuetext',$('eo').textContent);
+ $('source').innerHTML=T.kind==='simulated'?'Simulated. Nine events were planted, so the true peaks are known.':'Measured in one mouse neuron. Allen Institute for Brain Science (2021), <a href="https://doi.org/10.48324/dandi.000020/0.210913.1639">Patch-seq recordings from mouse visual cortex</a>, CC BY 4.0. The offsets were added in the analysis, not during the recording.';
+ plot('over',{x,y:V,xt:ticks(...x),yt:vt,xl:'time (ms)',h:270,foot:44,label:'Voltage trace with one mark per peak and rule',body:(X,Y,B,t,u)=>{if(u)return`<rect x="${X(E.peak_ms)-5}" width="10" y="${t}" height="${B-t+44}" fill="var(--band)"/>`;
+  let s=`<path clip-path="url(#kover)" fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linejoin="round" d="M${o.low.map((v,i)=>{const p=X(o.first_ms+(i+.5)*o.step_ms).toFixed(1);return p+' '+Y(v+b).toFixed(1)+'L'+p+' '+Y(o.high[i]+b).toFixed(1)}).join('L')}"/>`;
+  s+=rule(X,Y,-40,x,'ink',gateText())+rule(X,Y,-15,x,'a','voltage onset −15 mV');
+  C.forEach((k,j)=>{const y=B+13+j*20;s+=`<text x="${X(x[0])-8}" y="${y+4}" text-anchor="end" style="fill:var(--${COL[k]});font-weight:600">${k[0].toUpperCase()}</text>`+T.events.map((q,i)=>{const g=at(k,i);return`<circle cx="${X(q.peak_ms)}" cy="${y}" r="4" stroke="var(--${COL[k]})" stroke-width="1.5" fill="${g&&g.state===4?`var(--${COL[k]})`:'var(--bg)'}"/>`}).join('')});return s}});
+ strip(x);const c=counts(),use=r==='frozen'?[5,2,3,4]:[0,1,2,3,4],H=['Below −40 mV','Small bump','Threshold not reached','Too soon','Accepted','Not in the frozen list'];$('head').innerHTML='<tr><th>Rule</th>'+use.map(i=>`<th>${H[i]}</th>`).join('')+'</tr>';$('rows').innerHTML=C.map(k=>`<tr><td class="${COL[k]}">${k==='voltage'?'Voltage':'Slope'}</td>${use.map(i=>`<td>${c[k][i]}</td>`).join('')}</tr>`).join('');
+ const w=[E.peak_ms-4,E.peak_ms+2.5],xs=E.raw.map((_,i)=>E.first_ms+i*T.step_ms),band=(X,B,t)=>`<rect x="${X(E.peak_ms-3)}" width="${X(E.peak_ms)-X(E.peak_ms-3)}" y="${t}" height="${B-t}" fill="var(--band)"/>`,line=(id,X,Y,q)=>`<path clip-path="url(#k${id})" fill="none" stroke="var(--ink)" stroke-width="1.8" d="M${q.map((v,i)=>X(xs[i]).toFixed(1)+' '+Y(v).toFixed(1)).join('L')}"/>`;
+ const dot=(X,Y,k,v)=>{const g=at(k,e);return g&&g.state===4?`<circle cx="${X(g.onset)}" cy="${Y(v)}" r="5.5" fill="var(--${COL[k]})" stroke="var(--bg)"/>`:''};
+ plot('volt',{x:w,y:V,xt:ticks(...w),yt:vt,xl:'time (ms)',h:260,label:'Voltage around the chosen peak',body:(X,Y,B,t,u)=>u?band(X,B,t):line('volt',X,Y,E.raw.map(v=>v+b))+rule(X,Y,-15,w,'a','onset −15 mV')+rule(X,Y,-40,w,'ink',r==='A'?'gate −40 mV':r==='B'?'gate off':'gate at zero offset')+dot(X,Y,'voltage',-15)});
+ const top=Math.max(60,...E.slope.map(Math.abs)),m=Math.ceil(top/50)*50;
+ plot('slope',{x:w,y:[-m,m],xt:ticks(...w),yt:[-m,0,m],xl:'time (ms)',h:260,label:'Slope around the chosen peak',body:(X,Y,B,t,u)=>u?band(X,B,t):line('slope',X,Y,E.slope)+rule(X,Y,30,w,'b','30 mV/ms')+dot(X,Y,'slope',30)});
+ const why=k=>{const g=at(k,e);if(!g)return'not listed';return[`never a candidate, because the smoothed peak is below −40 mV`,`never a candidate, because it rises less than 12 mV above its surroundings`,`a candidate, but the threshold is not crossed in the search window`,`a candidate, but within 1.5 ms of an accepted spike`,`accepted, onset at ${g.onset==null?'':n(g.onset,3)} ms`,'not in the frozen list, because it was no candidate at zero offset'][g.state]};
+ $('say').innerHTML=`<span class="a">Voltage rule:</span> ${why('voltage')}.<br><span class="b">Slope rule:</span> ${why('slope')}.`}
+function start(){$('trace').value=0;$('rule').value='A';$('offset').value=D.offsets.indexOf(0);first();draw()}
+function first(){read();const i=T.kind==='simulated'?T.events.length-1:0;$('event').max=T.events.length-1;$('event').value=i}
+$('trace').innerHTML=D.traces.map((t,i)=>`<option value="${i}">${t.label}${t.kind==='measured'?', measured':''}</option>`).join('');$('offset').max=D.offsets.length-1;
+$('trace').onchange=()=>{first();draw()};$('rule').onchange=$('offset').oninput=$('event').oninput=draw;
+$('form').addEventListener('reset',q=>{q.preventDefault();start()});for(const f of['form','pick'])$(f).addEventListener('submit',q=>q.preventDefault());
+function row(){const c=changes(),o={event_id:id(e),trace:T.label,candidate_rule:r,offset_mV:b,peak_ms:T.events[e].peak_ms,gate_mV:r==='B'?null:GATE,voltage_threshold_mV:VOLTAGE,slope_threshold_mV_per_ms:SLOPE,smoothing_sigma_ms:SIGMA};
+ C.forEach(k=>{for(const[when,states]of[['before',T.states['0'][r]],['after',T.states[String(b)][r]]]){const g=states[e];o[`${k}_${when}`]=g?D.classes[g[k==='voltage'?0:2]]:null;o[`${k}_${when}_onset_ms`]=g?g[k==='voltage'?1:3]:null}o[`${k}_change`]=['retained','lost','added'].find(q=>c[k][q].includes(e))||null});return o}
+$('save').onclick=()=>{const v={source:T.kind,trace:T.label,offset_mV:b,candidate_rule:r,classes:D.classes,counts:counts(),row:row(),peak:{peak_ms:T.events[e].peak_ms,...Object.fromEntries(C.map(k=>[k,at(k,e)&&{state:D.classes[at(k,e).state],onset_ms:at(k,e).onset}]))}},u=URL.createObjectURL(new Blob([JSON.stringify(v,null,1)+'\n'],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='spikes.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1e3)};
+let w0=0;start();new ResizeObserver(()=>{if(innerWidth!==w0){w0=innerWidth;draw()}}).observe(document.body);
+</script></body></html>

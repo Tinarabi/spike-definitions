@@ -1,0 +1,1738 @@
+{
+ "source": "simulated",
+ "trace_rules_compared": 22752,
+ "trace_rules_different": [],
+ "largest_onset_difference_ms": 4.999899232416283e-07,
+ "count_cells_compared": 288,
+ "count_cells_different": [],
+ "totals": {
+  "C1|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 397,
+   "found": 397,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +0 gain 1|gate-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 397,
+   "found": 397,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +0 gain 1|gate-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +0 gain 1|open-global|voltage": {
+   "accepted": 397,
+   "found": 397,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +0 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +0 gain 1|open-local|voltage": {
+   "accepted": 397,
+   "found": 397,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +0 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +7 gain 1|gate-global|voltage": {
+   "accepted": 453,
+   "found": 453,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +7 gain 1|gate-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +7 gain 1|gate-local|voltage": {
+   "accepted": 453,
+   "found": 453,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +7 gain 1|gate-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +7 gain 1|open-global|voltage": {
+   "accepted": 453,
+   "found": 453,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +7 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +7 gain 1|open-local|voltage": {
+   "accepted": 453,
+   "found": 453,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset +7 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset -8 gain 1|gate-global|voltage": {
+   "accepted": 375,
+   "found": 375,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset -8 gain 1|gate-global|slope": {
+   "accepted": 457,
+   "found": 457,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset -8 gain 1|gate-local|voltage": {
+   "accepted": 375,
+   "found": 375,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset -8 gain 1|gate-local|slope": {
+   "accepted": 457,
+   "found": 457,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset -8 gain 1|open-global|voltage": {
+   "accepted": 375,
+   "found": 375,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset -8 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset -8 gain 1|open-local|voltage": {
+   "accepted": 375,
+   "found": 375,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C1|offset -8 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +0 gain 1|gate-global|slope": {
+   "accepted": 394,
+   "found": 394,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +0 gain 1|gate-local|slope": {
+   "accepted": 394,
+   "found": 394,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +0 gain 1|open-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +0 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +0 gain 1|open-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +0 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +8 gain 1|gate-global|voltage": {
+   "accepted": 413,
+   "found": 413,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +8 gain 1|gate-global|slope": {
+   "accepted": 439,
+   "found": 439,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +8 gain 1|gate-local|voltage": {
+   "accepted": 413,
+   "found": 413,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +8 gain 1|gate-local|slope": {
+   "accepted": 439,
+   "found": 439,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +8 gain 1|open-global|voltage": {
+   "accepted": 413,
+   "found": 413,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +8 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +8 gain 1|open-local|voltage": {
+   "accepted": 413,
+   "found": 413,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +8 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset -11 gain 1|gate-global|voltage": {
+   "accepted": 365,
+   "found": 365,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset -11 gain 1|gate-global|slope": {
+   "accepted": 386,
+   "found": 386,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset -11 gain 1|gate-local|voltage": {
+   "accepted": 365,
+   "found": 365,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset -11 gain 1|gate-local|slope": {
+   "accepted": 386,
+   "found": 386,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset -11 gain 1|open-global|voltage": {
+   "accepted": 365,
+   "found": 365,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset -11 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset -11 gain 1|open-local|voltage": {
+   "accepted": 365,
+   "found": 365,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset -11 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +13.5 gain 1|gate-global|voltage": {
+   "accepted": 440,
+   "found": 440,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +13.5 gain 1|gate-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +13.5 gain 1|gate-local|voltage": {
+   "accepted": 440,
+   "found": 440,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +13.5 gain 1|gate-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +13.5 gain 1|open-global|voltage": {
+   "accepted": 440,
+   "found": 440,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +13.5 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +13.5 gain 1|open-local|voltage": {
+   "accepted": 440,
+   "found": 440,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C2|offset +13.5 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 446,
+   "found": 446,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +0 gain 1|gate-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 446,
+   "found": 446,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +0 gain 1|gate-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +0 gain 1|open-global|voltage": {
+   "accepted": 446,
+   "found": 446,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +0 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +0 gain 1|open-local|voltage": {
+   "accepted": 446,
+   "found": 446,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +0 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset -9 gain 1|gate-global|voltage": {
+   "accepted": 411,
+   "found": 411,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset -9 gain 1|gate-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset -9 gain 1|gate-local|voltage": {
+   "accepted": 411,
+   "found": 411,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset -9 gain 1|gate-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset -9 gain 1|open-global|voltage": {
+   "accepted": 411,
+   "found": 411,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset -9 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset -9 gain 1|open-local|voltage": {
+   "accepted": 411,
+   "found": 411,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset -9 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +9 gain 1|gate-global|voltage": {
+   "accepted": 461,
+   "found": 461,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +9 gain 1|gate-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +9 gain 1|gate-local|voltage": {
+   "accepted": 461,
+   "found": 461,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +9 gain 1|gate-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +9 gain 1|open-global|voltage": {
+   "accepted": 461,
+   "found": 461,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +9 gain 1|open-global|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +9 gain 1|open-local|voltage": {
+   "accepted": 461,
+   "found": 461,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C3|offset +9 gain 1|open-local|slope": {
+   "accepted": 458,
+   "found": 458,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +0 gain 1|gate-global|slope": {
+   "accepted": 402,
+   "found": 402,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +0 gain 1|gate-local|slope": {
+   "accepted": 402,
+   "found": 402,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +0 gain 1|open-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +0 gain 1|open-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C4|offset +0 gain 1|open-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +0 gain 1|open-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C4|offset +12 gain 1|gate-global|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +12 gain 1|gate-global|slope": {
+   "accepted": 516,
+   "found": 458,
+   "artifact_fp": 58,
+   "other_fp": 0
+  },
+  "C4|offset +12 gain 1|gate-local|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +12 gain 1|gate-local|slope": {
+   "accepted": 516,
+   "found": 458,
+   "artifact_fp": 58,
+   "other_fp": 0
+  },
+  "C4|offset +12 gain 1|open-global|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +12 gain 1|open-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C4|offset +12 gain 1|open-local|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C4|offset +12 gain 1|open-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset +0 gain 1|gate-global|slope": {
+   "accepted": 722,
+   "found": 402,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset +0 gain 1|gate-local|slope": {
+   "accepted": 722,
+   "found": 402,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset +0 gain 1|open-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset +0 gain 1|open-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset +0 gain 1|open-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset +0 gain 1|open-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset +12 gain 1|gate-global|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset +12 gain 1|gate-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset +12 gain 1|gate-local|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset +12 gain 1|gate-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset +12 gain 1|open-global|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset +12 gain 1|open-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset +12 gain 1|open-local|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset +12 gain 1|open-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset -12 gain 1|gate-global|voltage": {
+   "accepted": 361,
+   "found": 361,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset -12 gain 1|gate-global|slope": {
+   "accepted": 383,
+   "found": 383,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset -12 gain 1|gate-local|voltage": {
+   "accepted": 361,
+   "found": 361,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset -12 gain 1|gate-local|slope": {
+   "accepted": 383,
+   "found": 383,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset -12 gain 1|open-global|voltage": {
+   "accepted": 361,
+   "found": 361,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset -12 gain 1|open-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C5|offset -12 gain 1|open-local|voltage": {
+   "accepted": 361,
+   "found": 361,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C5|offset -12 gain 1|open-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset -13.5 gain 1|gate-global|voltage": {
+   "accepted": 353,
+   "found": 353,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset -13.5 gain 1|gate-global|slope": {
+   "accepted": 376,
+   "found": 376,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset -13.5 gain 1|gate-local|voltage": {
+   "accepted": 353,
+   "found": 353,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset -13.5 gain 1|gate-local|slope": {
+   "accepted": 376,
+   "found": 376,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset -13.5 gain 1|open-global|voltage": {
+   "accepted": 353,
+   "found": 353,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset -13.5 gain 1|open-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset -13.5 gain 1|open-local|voltage": {
+   "accepted": 353,
+   "found": 353,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset -13.5 gain 1|open-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset +0 gain 1|gate-global|slope": {
+   "accepted": 746,
+   "found": 426,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset +0 gain 1|gate-local|slope": {
+   "accepted": 746,
+   "found": 426,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset +0 gain 1|open-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset +0 gain 1|open-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset +0 gain 1|open-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset +0 gain 1|open-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset +6 gain 1|gate-global|voltage": {
+   "accepted": 401,
+   "found": 401,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset +6 gain 1|gate-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset +6 gain 1|gate-local|voltage": {
+   "accepted": 401,
+   "found": 401,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset +6 gain 1|gate-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset +6 gain 1|open-global|voltage": {
+   "accepted": 401,
+   "found": 401,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset +6 gain 1|open-global|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C6|offset +6 gain 1|open-local|voltage": {
+   "accepted": 401,
+   "found": 401,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C6|offset +6 gain 1|open-local|slope": {
+   "accepted": 778,
+   "found": 458,
+   "artifact_fp": 320,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 0.83|gate-global|voltage": {
+   "accepted": 391,
+   "found": 391,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 0.83|gate-global|slope": {
+   "accepted": 444,
+   "found": 444,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 0.83|gate-local|voltage": {
+   "accepted": 391,
+   "found": 391,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 0.83|gate-local|slope": {
+   "accepted": 444,
+   "found": 444,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 0.83|open-global|voltage": {
+   "accepted": 391,
+   "found": 391,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 0.83|open-global|slope": {
+   "accepted": 449,
+   "found": 449,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 0.83|open-local|voltage": {
+   "accepted": 391,
+   "found": 391,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 0.83|open-local|slope": {
+   "accepted": 449,
+   "found": 449,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 1.17|gate-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 1.17|gate-global|slope": {
+   "accepted": 433,
+   "found": 433,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 1.17|gate-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 1.17|gate-local|slope": {
+   "accepted": 433,
+   "found": 433,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 1.17|open-global|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 1.17|open-global|slope": {
+   "accepted": 498,
+   "found": 498,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 1.17|open-local|voltage": {
+   "accepted": 384,
+   "found": 384,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +0 gain 1.17|open-local|slope": {
+   "accepted": 498,
+   "found": 498,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +8 gain 0.83|gate-global|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +8 gain 0.83|gate-global|slope": {
+   "accepted": 449,
+   "found": 449,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +8 gain 0.83|gate-local|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +8 gain 0.83|gate-local|slope": {
+   "accepted": 449,
+   "found": 449,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +8 gain 0.83|open-global|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +8 gain 0.83|open-global|slope": {
+   "accepted": 449,
+   "found": 449,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +8 gain 0.83|open-local|voltage": {
+   "accepted": 431,
+   "found": 431,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "C7|offset +8 gain 0.83|open-local|slope": {
+   "accepted": 449,
+   "found": 449,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +0 gain 1|gate-global|slope": {
+   "accepted": 616,
+   "found": 616,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +0 gain 1|gate-local|slope": {
+   "accepted": 616,
+   "found": 616,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +0 gain 1|open-global|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +0 gain 1|open-global|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +0 gain 1|open-local|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +0 gain 1|open-local|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +15 gain 1|gate-global|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +15 gain 1|gate-global|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +15 gain 1|gate-local|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +15 gain 1|gate-local|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +15 gain 1|open-global|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +15 gain 1|open-global|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +15 gain 1|open-local|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset +15 gain 1|open-local|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset -15 gain 1|gate-global|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset -15 gain 1|gate-global|slope": {
+   "accepted": 576,
+   "found": 576,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset -15 gain 1|gate-local|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset -15 gain 1|gate-local|slope": {
+   "accepted": 576,
+   "found": 576,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset -15 gain 1|open-global|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset -15 gain 1|open-global|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset -15 gain 1|open-local|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-clean|offset -15 gain 1|open-local|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +0 gain 1|gate-global|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +0 gain 1|gate-local|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +0 gain 1|open-global|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +0 gain 1|open-global|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +0 gain 1|open-local|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +0 gain 1|open-local|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +15 gain 1|gate-global|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +15 gain 1|gate-global|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +15 gain 1|gate-local|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +15 gain 1|gate-local|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +15 gain 1|open-global|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +15 gain 1|open-global|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +15 gain 1|open-local|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset +15 gain 1|open-local|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset -15 gain 1|gate-global|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset -15 gain 1|gate-global|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset -15 gain 1|gate-local|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset -15 gain 1|gate-local|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset -15 gain 1|open-global|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset -15 gain 1|open-global|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset -15 gain 1|open-local|voltage": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-noise|offset -15 gain 1|open-local|slope": {
+   "accepted": 0,
+   "found": 0,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +0 gain 1|gate-global|slope": {
+   "accepted": 616,
+   "found": 616,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +0 gain 1|gate-local|slope": {
+   "accepted": 616,
+   "found": 616,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +0 gain 1|open-global|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +0 gain 1|open-global|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +0 gain 1|open-local|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +0 gain 1|open-local|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +15 gain 1|gate-global|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +15 gain 1|gate-global|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +15 gain 1|gate-local|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +15 gain 1|gate-local|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +15 gain 1|open-global|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +15 gain 1|open-global|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +15 gain 1|open-local|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset +15 gain 1|open-local|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset -15 gain 1|gate-global|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset -15 gain 1|gate-global|slope": {
+   "accepted": 576,
+   "found": 576,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset -15 gain 1|gate-local|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset -15 gain 1|gate-local|slope": {
+   "accepted": 576,
+   "found": 576,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset -15 gain 1|open-global|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset -15 gain 1|open-global|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset -15 gain 1|open-local|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-20|offset -15 gain 1|open-local|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +0 gain 1|gate-global|slope": {
+   "accepted": 916,
+   "found": 616,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +0 gain 1|gate-local|slope": {
+   "accepted": 916,
+   "found": 616,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +0 gain 1|open-global|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +0 gain 1|open-global|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +0 gain 1|open-local|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +0 gain 1|open-local|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +15 gain 1|gate-global|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +15 gain 1|gate-global|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +15 gain 1|gate-local|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +15 gain 1|gate-local|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +15 gain 1|open-global|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +15 gain 1|open-global|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +15 gain 1|open-local|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset +15 gain 1|open-local|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset -15 gain 1|gate-global|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset -15 gain 1|gate-global|slope": {
+   "accepted": 576,
+   "found": 576,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset -15 gain 1|gate-local|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset -15 gain 1|gate-local|slope": {
+   "accepted": 576,
+   "found": 576,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset -15 gain 1|open-global|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset -15 gain 1|open-global|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset -15 gain 1|open-local|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-rectangle-40|offset -15 gain 1|open-local|slope": {
+   "accepted": 1015,
+   "found": 715,
+   "artifact_fp": 300,
+   "other_fp": 0
+  },
+  "control-plateau|offset +0 gain 1|gate-global|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset +0 gain 1|gate-global|slope": {
+   "accepted": 716,
+   "found": 616,
+   "artifact_fp": 100,
+   "other_fp": 0
+  },
+  "control-plateau|offset +0 gain 1|gate-local|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset +0 gain 1|gate-local|slope": {
+   "accepted": 616,
+   "found": 616,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset +0 gain 1|open-global|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset +0 gain 1|open-global|slope": {
+   "accepted": 815,
+   "found": 715,
+   "artifact_fp": 100,
+   "other_fp": 0
+  },
+  "control-plateau|offset +0 gain 1|open-local|voltage": {
+   "accepted": 602,
+   "found": 602,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset +0 gain 1|open-local|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset +15 gain 1|gate-global|voltage": {
+   "accepted": 793,
+   "found": 693,
+   "artifact_fp": 100,
+   "other_fp": 0
+  },
+  "control-plateau|offset +15 gain 1|gate-global|slope": {
+   "accepted": 815,
+   "found": 715,
+   "artifact_fp": 100,
+   "other_fp": 0
+  },
+  "control-plateau|offset +15 gain 1|gate-local|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset +15 gain 1|gate-local|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset +15 gain 1|open-global|voltage": {
+   "accepted": 793,
+   "found": 693,
+   "artifact_fp": 100,
+   "other_fp": 0
+  },
+  "control-plateau|offset +15 gain 1|open-global|slope": {
+   "accepted": 815,
+   "found": 715,
+   "artifact_fp": 100,
+   "other_fp": 0
+  },
+  "control-plateau|offset +15 gain 1|open-local|voltage": {
+   "accepted": 693,
+   "found": 693,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset +15 gain 1|open-local|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset -15 gain 1|gate-global|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset -15 gain 1|gate-global|slope": {
+   "accepted": 576,
+   "found": 576,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset -15 gain 1|gate-local|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset -15 gain 1|gate-local|slope": {
+   "accepted": 576,
+   "found": 576,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset -15 gain 1|open-global|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset -15 gain 1|open-global|slope": {
+   "accepted": 815,
+   "found": 715,
+   "artifact_fp": 100,
+   "other_fp": 0
+  },
+  "control-plateau|offset -15 gain 1|open-local|voltage": {
+   "accepted": 522,
+   "found": 522,
+   "artifact_fp": 0,
+   "other_fp": 0
+  },
+  "control-plateau|offset -15 gain 1|open-local|slope": {
+   "accepted": 715,
+   "found": 715,
+   "artifact_fp": 0,
+   "other_fp": 0
+  }
+ }
+}

@@ -1,0 +1,1461 @@
+{
+  "numbers": {
+    "sweep A 0 slope": {
+      "value": 6,
+      "text": "6",
+      "meaning": "sweep A 0 slope",
+      "file": "origins/simulated.json"
+    },
+    "sweep A 0 voltage": {
+      "value": 6,
+      "text": "6",
+      "meaning": "sweep A 0 voltage",
+      "file": "origins/simulated.json"
+    },
+    "sweep A 15 slope": {
+      "value": 7,
+      "text": "7",
+      "meaning": "sweep A 15 slope",
+      "file": "origins/simulated.json"
+    },
+    "sweep A 15 voltage": {
+      "value": 7,
+      "text": "7",
+      "meaning": "sweep A 15 voltage",
+      "file": "origins/simulated.json"
+    },
+    "sweep B 0 slope": {
+      "value": 7,
+      "text": "7",
+      "meaning": "sweep B 0 slope",
+      "file": "origins/simulated.json"
+    },
+    "sweep B 0 voltage": {
+      "value": 6,
+      "text": "6",
+      "meaning": "sweep B 0 voltage",
+      "file": "origins/simulated.json"
+    },
+    "sweep B 15 slope": {
+      "value": 7,
+      "text": "7",
+      "meaning": "sweep B 15 slope",
+      "file": "origins/simulated.json"
+    },
+    "sweep B 15 voltage": {
+      "value": 7,
+      "text": "7",
+      "meaning": "sweep B 15 voltage",
+      "file": "origins/simulated.json"
+    },
+    "sweep candidates 0": {
+      "value": 8,
+      "text": "8",
+      "meaning": "sweep candidates 0",
+      "file": "origins/simulated.json"
+    },
+    "sweep candidates 15": {
+      "value": 9,
+      "text": "9",
+      "meaning": "sweep candidates 15",
+      "file": "origins/simulated.json"
+    },
+    "sweep planted events": {
+      "value": 9,
+      "text": "9",
+      "meaning": "sweep planted events",
+      "file": "origins/simulated.json"
+    },
+    "sweep weak peak time": {
+      "value": 99.2,
+      "text": "99.2 ms",
+      "meaning": "sweep weak peak time",
+      "file": "origins/simulated.json"
+    },
+    "sweep small fast peak time": {
+      "value": 38.2,
+      "text": "38.2 ms",
+      "meaning": "sweep small fast peak time",
+      "file": "origins/simulated.json"
+    },
+    "weak peak height": {
+      "value": -44.7281872496589,
+      "text": "−44.7 mV",
+      "meaning": "highest point of the smoothed weak peak",
+      "file": "spikes.py"
+    },
+    "flip offset": {
+      "value": 4.728187249658902,
+      "text": "4.7 mV",
+      "meaning": "offset that lifts the weak peak to the gate",
+      "file": "spikes.py"
+    },
+    "small fast peak height": {
+      "value": -23.68143148690221,
+      "text": "−23.7 mV",
+      "meaning": "small fast peak height",
+      "file": "spikes.py"
+    },
+    "new traces": {
+      "value": 200,
+      "text": "200",
+      "meaning": "new traces",
+      "file": "origins/simulated.json"
+    },
+    "new slope gain": {
+      "value": 0.99,
+      "text": "0.99",
+      "meaning": "new slope gain",
+      "file": "origins/simulated.json"
+    },
+    "new slope gain interval": {
+      "value": [
+        0.975,
+        1.0
+      ],
+      "text": "0.975 to 1.00",
+      "meaning": "new slope gain interval",
+      "file": "origins/simulated.json"
+    },
+    "new voltage gain": {
+      "value": 0.885,
+      "text": "0.89",
+      "meaning": "new voltage gain",
+      "file": "origins/simulated.json"
+    },
+    "new gain from below the gate": {
+      "value": 198,
+      "text": "198",
+      "meaning": "new gain from below the gate",
+      "file": "origins/simulated.json"
+    },
+    "new pairs changed": {
+      "value": 1748,
+      "text": "1,748",
+      "meaning": "new pairs changed",
+      "file": "origins/simulated.json"
+    },
+    "new pairs": {
+      "value": 2400,
+      "text": "2,400",
+      "meaning": "new pairs",
+      "file": "origins/simulated.json"
+    },
+    "gain 0.9 changed traces": {
+      "value": 17,
+      "text": "17",
+      "meaning": "gain 0.9 changed traces",
+      "file": "origins/simulated.json"
+    },
+    "gain 1.1 changed traces": {
+      "value": 41,
+      "text": "41",
+      "meaning": "gain 1.1 changed traces",
+      "file": "origins/simulated.json"
+    },
+    "glitch rest A": {
+      "value": 6.115,
+      "text": "6.12",
+      "meaning": "glitch rest A",
+      "file": "origins/simulated.json"
+    },
+    "glitch rest B": {
+      "value": 10.105,
+      "text": "10.11",
+      "meaning": "glitch rest B",
+      "file": "origins/simulated.json"
+    },
+    "glitch shifted A": {
+      "value": 10.105,
+      "text": "10.11",
+      "meaning": "glitch shifted A",
+      "file": "origins/simulated.json"
+    },
+    "glitch shifted B": {
+      "value": 10.105,
+      "text": "10.11",
+      "meaning": "glitch shifted B",
+      "file": "origins/simulated.json"
+    },
+    "factorial added at 10 mV": {
+      "value": 0.01,
+      "text": "0.01",
+      "meaning": "factorial added at 10 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 15 mV": {
+      "value": 0.925,
+      "text": "0.93",
+      "meaning": "factorial added at 15 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 20 mV": {
+      "value": 1.0,
+      "text": "1.00",
+      "meaning": "factorial added at 20 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 25 mV": {
+      "value": 0.615,
+      "text": "0.61",
+      "meaning": "factorial added at 25 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 30 mV": {
+      "value": 0.105,
+      "text": "0.10",
+      "meaning": "factorial added at 30 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 35 mV": {
+      "value": 0.0,
+      "text": "0.00",
+      "meaning": "factorial added at 35 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 40 mV": {
+      "value": 0.0,
+      "text": "0.00",
+      "meaning": "factorial added at 40 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 45 mV": {
+      "value": 0.0,
+      "text": "0.00",
+      "meaning": "factorial added at 45 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 50 mV": {
+      "value": 0.0,
+      "text": "0.00",
+      "meaning": "factorial added at 50 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 55 mV": {
+      "value": 0.0,
+      "text": "0.00",
+      "meaning": "factorial added at 55 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial added at 60 mV": {
+      "value": 0.0,
+      "text": "0.00",
+      "meaning": "factorial added at 60 mV",
+      "file": "factors/summary.json"
+    },
+    "factorial weak peak at 20": {
+      "value": -45.766180000000006,
+      "text": "−45.8 mV",
+      "meaning": "factorial weak peak at 20",
+      "file": "factors/summary.json"
+    },
+    "factorial identity comparisons": {
+      "value": 105600,
+      "text": "105,600",
+      "meaning": "factorial identity comparisons",
+      "file": "factors/summary.json"
+    },
+    "factorial identity changes": {
+      "value": 0,
+      "text": "0",
+      "meaning": "factorial identity changes",
+      "file": "factors/summary.json"
+    },
+    "factorial lost at minus 15": {
+      "value": 1493,
+      "text": "1,493",
+      "meaning": "factorial lost at minus 15",
+      "file": "factors/summary.json"
+    },
+    "factorial accepted unaltered": {
+      "value": 14766,
+      "text": "14,766",
+      "meaning": "factorial accepted unaltered",
+      "file": "factors/summary.json"
+    },
+    "rectangles per height": {
+      "value": 600,
+      "text": "600",
+      "meaning": "rectangles per height",
+      "file": "factors/summary.json"
+    },
+    "rectangles all heights": {
+      "value": 6600,
+      "text": "6,600",
+      "meaning": "rectangles all heights",
+      "file": "factors/summary.json"
+    },
+    "suite seeds": {
+      "value": 64,
+      "text": "64",
+      "meaning": "suite seeds",
+      "file": "suite/settings.json"
+    },
+    "control seeds": {
+      "value": 100,
+      "text": "100",
+      "meaning": "control seeds",
+      "file": "suite/table.json"
+    },
+    "suite conditions": {
+      "value": 7,
+      "text": "7",
+      "meaning": "suite conditions",
+      "file": "suite/settings.json"
+    },
+    "suite controls": {
+      "value": 5,
+      "text": "5",
+      "meaning": "suite controls",
+      "file": "suite/table.json"
+    },
+    "planted per condition": {
+      "value": 576,
+      "text": "576",
+      "meaning": "planted per condition",
+      "file": "suite/table.json"
+    },
+    "C1 +0 1 gate found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C1 +0 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C1 +0 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 +0 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C1 +0 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C1 +0 1 open found",
+      "file": "suite/table.json"
+    },
+    "C1 +0 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 +0 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C1 +7 1 gate found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C1 +7 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C1 +7 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 +7 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C1 +7 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C1 +7 1 open found",
+      "file": "suite/table.json"
+    },
+    "C1 +7 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 +7 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C1 minus 8 1 gate found": {
+      "value": 457,
+      "text": "457",
+      "meaning": "C1 minus 8 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C1 minus 8 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 minus 8 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C1 minus 8 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C1 minus 8 1 open found",
+      "file": "suite/table.json"
+    },
+    "C1 minus 8 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 minus 8 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C2 +0 1 gate found": {
+      "value": 394,
+      "text": "394",
+      "meaning": "C2 +0 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C2 +0 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 +0 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C2 +0 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C2 +0 1 open found",
+      "file": "suite/table.json"
+    },
+    "C2 +0 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 +0 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C2 +8 1 gate found": {
+      "value": 439,
+      "text": "439",
+      "meaning": "C2 +8 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C2 +8 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 +8 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C2 +8 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C2 +8 1 open found",
+      "file": "suite/table.json"
+    },
+    "C2 +8 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 +8 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C2 minus 11 1 gate found": {
+      "value": 386,
+      "text": "386",
+      "meaning": "C2 minus 11 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C2 minus 11 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 minus 11 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C2 minus 11 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C2 minus 11 1 open found",
+      "file": "suite/table.json"
+    },
+    "C2 minus 11 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 minus 11 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C2 +13.5 1 gate found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C2 +13.5 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C2 +13.5 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 +13.5 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C2 +13.5 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C2 +13.5 1 open found",
+      "file": "suite/table.json"
+    },
+    "C2 +13.5 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 +13.5 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C3 +0 1 gate found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C3 +0 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C3 +0 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 +0 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C3 +0 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C3 +0 1 open found",
+      "file": "suite/table.json"
+    },
+    "C3 +0 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 +0 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C3 minus 9 1 gate found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C3 minus 9 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C3 minus 9 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 minus 9 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C3 minus 9 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C3 minus 9 1 open found",
+      "file": "suite/table.json"
+    },
+    "C3 minus 9 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 minus 9 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C3 +9 1 gate found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C3 +9 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C3 +9 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 +9 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C3 +9 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C3 +9 1 open found",
+      "file": "suite/table.json"
+    },
+    "C3 +9 1 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 +9 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C4 +0 1 gate found": {
+      "value": 402,
+      "text": "402",
+      "meaning": "C4 +0 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C4 +0 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C4 +0 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C4 +0 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C4 +0 1 open found",
+      "file": "suite/table.json"
+    },
+    "C4 +0 1 open artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C4 +0 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C4 +12 1 gate found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C4 +12 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C4 +12 1 gate artifacts": {
+      "value": 58,
+      "text": "58",
+      "meaning": "C4 +12 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C4 +12 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C4 +12 1 open found",
+      "file": "suite/table.json"
+    },
+    "C4 +12 1 open artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C4 +12 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C5 +0 1 gate found": {
+      "value": 402,
+      "text": "402",
+      "meaning": "C5 +0 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C5 +0 1 gate artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C5 +0 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C5 +0 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C5 +0 1 open found",
+      "file": "suite/table.json"
+    },
+    "C5 +0 1 open artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C5 +0 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C5 +12 1 gate found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C5 +12 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C5 +12 1 gate artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C5 +12 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C5 +12 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C5 +12 1 open found",
+      "file": "suite/table.json"
+    },
+    "C5 +12 1 open artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C5 +12 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C5 minus 12 1 gate found": {
+      "value": 383,
+      "text": "383",
+      "meaning": "C5 minus 12 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C5 minus 12 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C5 minus 12 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C5 minus 12 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C5 minus 12 1 open found",
+      "file": "suite/table.json"
+    },
+    "C5 minus 12 1 open artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C5 minus 12 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 minus 13.5 1 gate found": {
+      "value": 376,
+      "text": "376",
+      "meaning": "C6 minus 13.5 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C6 minus 13.5 1 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 minus 13.5 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 minus 13.5 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C6 minus 13.5 1 open found",
+      "file": "suite/table.json"
+    },
+    "C6 minus 13.5 1 open artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C6 minus 13.5 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 +0 1 gate found": {
+      "value": 426,
+      "text": "426",
+      "meaning": "C6 +0 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C6 +0 1 gate artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C6 +0 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 +0 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C6 +0 1 open found",
+      "file": "suite/table.json"
+    },
+    "C6 +0 1 open artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C6 +0 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 +6 1 gate found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C6 +6 1 gate found",
+      "file": "suite/table.json"
+    },
+    "C6 +6 1 gate artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C6 +6 1 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 +6 1 open found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C6 +6 1 open found",
+      "file": "suite/table.json"
+    },
+    "C6 +6 1 open artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C6 +6 1 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C7 +0 0.83 gate found": {
+      "value": 444,
+      "text": "444",
+      "meaning": "C7 +0 0.83 gate found",
+      "file": "suite/table.json"
+    },
+    "C7 +0 0.83 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 +0 0.83 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C7 +0 0.83 open found": {
+      "value": 449,
+      "text": "449",
+      "meaning": "C7 +0 0.83 open found",
+      "file": "suite/table.json"
+    },
+    "C7 +0 0.83 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 +0 0.83 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C7 +0 1.17 gate found": {
+      "value": 433,
+      "text": "433",
+      "meaning": "C7 +0 1.17 gate found",
+      "file": "suite/table.json"
+    },
+    "C7 +0 1.17 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 +0 1.17 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C7 +0 1.17 open found": {
+      "value": 498,
+      "text": "498",
+      "meaning": "C7 +0 1.17 open found",
+      "file": "suite/table.json"
+    },
+    "C7 +0 1.17 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 +0 1.17 open artifacts",
+      "file": "suite/table.json"
+    },
+    "C7 +8 0.83 gate found": {
+      "value": 449,
+      "text": "449",
+      "meaning": "C7 +8 0.83 gate found",
+      "file": "suite/table.json"
+    },
+    "C7 +8 0.83 gate artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 +8 0.83 gate artifacts",
+      "file": "suite/table.json"
+    },
+    "C7 +8 0.83 open found": {
+      "value": 449,
+      "text": "449",
+      "meaning": "C7 +8 0.83 open found",
+      "file": "suite/table.json"
+    },
+    "C7 +8 0.83 open artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 +8 0.83 open artifacts",
+      "file": "suite/table.json"
+    },
+    "suite rows": {
+      "value": 21,
+      "text": "21",
+      "meaning": "suite rows",
+      "file": "suite/table.json"
+    },
+    "largest gate cost": {
+      "value": 82,
+      "text": "82",
+      "meaning": "largest gate cost",
+      "file": "suite/table.json"
+    },
+    "C2 plus 8 per trace": {
+      "value": 0.703125,
+      "text": "0.70",
+      "meaning": "C2 plus 8 per trace",
+      "file": "suite/table.json"
+    },
+    "C2 plus 8 interval": {
+      "value": [
+        0.59375,
+        0.8125
+      ],
+      "text": "0.59 to 0.81",
+      "meaning": "C2 plus 8 interval",
+      "file": "suite/table.json"
+    },
+    "C2 minus 11 per trace": {
+      "value": 0.125,
+      "text": "0.125",
+      "meaning": "C2 minus 11 per trace",
+      "file": "suite/table.json"
+    },
+    "C2 minus 11 interval": {
+      "value": [
+        0.046875,
+        0.203125
+      ],
+      "text": "0.047 to 0.203",
+      "meaning": "C2 minus 11 interval",
+      "file": "suite/table.json"
+    },
+    "C2 plus 13.5 per trace": {
+      "value": 1.0,
+      "text": "1.00",
+      "meaning": "C2 plus 13.5 per trace",
+      "file": "suite/table.json"
+    },
+    "C2 plus 13.5 interval": {
+      "value": [
+        1.0,
+        1.0
+      ],
+      "text": "1.00 to 1.00",
+      "meaning": "C2 plus 13.5 interval",
+      "file": "suite/table.json"
+    },
+    "C6 minus 13.5 per trace": {
+      "value": 5.78125,
+      "text": "5.78",
+      "meaning": "C6 minus 13.5 per trace",
+      "file": "suite/table.json"
+    },
+    "C6 minus 13.5 interval": {
+      "value": [
+        5.609375,
+        5.953125
+      ],
+      "text": "5.61 to 5.95",
+      "meaning": "C6 minus 13.5 interval",
+      "file": "suite/table.json"
+    },
+    "C4 pulses cost": {
+      "value": 56,
+      "text": "56",
+      "meaning": "C4 pulses cost",
+      "file": "suite/table.json"
+    },
+    "suite identity comparisons": {
+      "value": 6656,
+      "text": "6,656",
+      "meaning": "suite identity comparisons",
+      "file": "suite/table.json"
+    },
+    "window comparisons": {
+      "value": 16128,
+      "text": "16,128",
+      "meaning": "window comparisons",
+      "file": "suite/table.json"
+    },
+    "window differences": {
+      "value": 0,
+      "text": "0",
+      "meaning": "window differences",
+      "file": "suite/table.json"
+    },
+    "offset or gain variants": {
+      "value": 21,
+      "text": "21",
+      "meaning": "offset or gain variants",
+      "file": "suite/table.json"
+    },
+    "broad events missed": {
+      "value": 54,
+      "text": "54",
+      "meaning": "broad events missed",
+      "file": "suite/table.json"
+    },
+    "close pair seconds missed": {
+      "value": 64,
+      "text": "64",
+      "meaning": "close pair seconds missed",
+      "file": "suite/table.json"
+    },
+    "unit gain found without gate": {
+      "value": 458,
+      "text": "458",
+      "meaning": "unit gain found without gate",
+      "file": "suite/table.json"
+    },
+    "unit gain missed without gate": {
+      "value": 118,
+      "text": "118",
+      "meaning": "unit gain missed without gate",
+      "file": "suite/table.json"
+    },
+    "C4 gate -44.5 found": {
+      "value": 439,
+      "text": "439",
+      "meaning": "C4 gate -44.5 found",
+      "file": "suite/table.json"
+    },
+    "C4 gate -44.5 artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C4 gate -44.5 artifacts",
+      "file": "suite/table.json"
+    },
+    "C4 gate -40 found": {
+      "value": 402,
+      "text": "402",
+      "meaning": "C4 gate -40 found",
+      "file": "suite/table.json"
+    },
+    "C4 gate -40 artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C4 gate -40 artifacts",
+      "file": "suite/table.json"
+    },
+    "C4 gate -36.5 found": {
+      "value": 394,
+      "text": "394",
+      "meaning": "C4 gate -36.5 found",
+      "file": "suite/table.json"
+    },
+    "C4 gate -36.5 artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C4 gate -36.5 artifacts",
+      "file": "suite/table.json"
+    },
+    "C4 gate off found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C4 gate off found",
+      "file": "suite/table.json"
+    },
+    "C4 gate off artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C4 gate off artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 shifted gate -44.5 found": {
+      "value": 392,
+      "text": "392",
+      "meaning": "C6 shifted gate -44.5 found",
+      "file": "suite/table.json"
+    },
+    "C6 shifted gate -44.5 artifacts": {
+      "value": 4,
+      "text": "4",
+      "meaning": "C6 shifted gate -44.5 artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 shifted gate -40 found": {
+      "value": 376,
+      "text": "376",
+      "meaning": "C6 shifted gate -40 found",
+      "file": "suite/table.json"
+    },
+    "C6 shifted gate -40 artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 shifted gate -40 artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 shifted gate -36.5 found": {
+      "value": 359,
+      "text": "359",
+      "meaning": "C6 shifted gate -36.5 found",
+      "file": "suite/table.json"
+    },
+    "C6 shifted gate -36.5 artifacts": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 shifted gate -36.5 artifacts",
+      "file": "suite/table.json"
+    },
+    "C6 shifted gate off found": {
+      "value": 458,
+      "text": "458",
+      "meaning": "C6 shifted gate off found",
+      "file": "suite/table.json"
+    },
+    "C6 shifted gate off artifacts": {
+      "value": 320,
+      "text": "320",
+      "meaning": "C6 shifted gate off artifacts",
+      "file": "suite/table.json"
+    },
+    "C2 voltage replaced": {
+      "value": 7,
+      "text": "7",
+      "meaning": "C2 voltage replaced",
+      "file": "suite/table.json"
+    },
+    "C7 reference events": {
+      "value": 477,
+      "text": "477",
+      "meaning": "C7 reference events",
+      "file": "suite/table.json"
+    },
+    "C7 lost at 0.83": {
+      "value": 28,
+      "text": "28",
+      "meaning": "C7 lost at 0.83",
+      "file": "suite/table.json"
+    },
+    "C7 added at 1.17": {
+      "value": 21,
+      "text": "21",
+      "meaning": "C7 added at 1.17",
+      "file": "suite/table.json"
+    },
+    "plateau rejected at 2.3 ms": {
+      "value": 100,
+      "text": "100",
+      "meaning": "plateau rejected at 2.3 ms",
+      "file": "suite/table.json"
+    },
+    "plateau rejected at 5 ms": {
+      "value": 100,
+      "text": "100",
+      "meaning": "plateau rejected at 5 ms",
+      "file": "suite/table.json"
+    },
+    "plateau rejected at 8.5 ms": {
+      "value": 0,
+      "text": "0",
+      "meaning": "plateau rejected at 8.5 ms",
+      "file": "suite/table.json"
+    },
+    "controls passed": {
+      "value": 7,
+      "text": "7",
+      "meaning": "controls passed",
+      "file": "suite/table.json"
+    },
+    "control rectangles": {
+      "value": 300,
+      "text": "300",
+      "meaning": "control rectangles",
+      "file": "suite/table.json"
+    },
+    "clean found with gate": {
+      "value": 616,
+      "text": "616",
+      "meaning": "clean found with gate",
+      "file": "suite/table.json"
+    },
+    "clean found without gate": {
+      "value": 715,
+      "text": "715",
+      "meaning": "clean found without gate",
+      "file": "suite/table.json"
+    },
+    "plateau prominence whole": {
+      "value": 37.158508275436525,
+      "text": "37.2 mV",
+      "meaning": "prominence of the plateau peak, first control seed, whole",
+      "file": "suite.py"
+    },
+    "plateau prominence 5 ms": {
+      "value": 7.271014454320827,
+      "text": "7.3 mV",
+      "meaning": "prominence of the plateau peak, first control seed, 5 ms",
+      "file": "suite.py"
+    },
+    "plateau prominence 8.5 ms": {
+      "value": 37.158508275436525,
+      "text": "37.2 mV",
+      "meaning": "prominence of the plateau peak, first control seed, 8.5 ms",
+      "file": "suite.py"
+    },
+    "C2 weak event median height": {
+      "value": -47.12740302282767,
+      "text": "−47.1 mV",
+      "meaning": "C2 weak event median height",
+      "file": "suite/settings.json"
+    },
+    "C4 weak event median height": {
+      "value": -43.385707231552374,
+      "text": "−43.4 mV",
+      "meaning": "C4 weak event median height",
+      "file": "suite/settings.json"
+    },
+    "C4 inserted shape median height": {
+      "value": -52.08046915702828,
+      "text": "−52.1 mV",
+      "meaning": "C4 inserted shape median height",
+      "file": "suite/settings.json"
+    },
+    "C5 weak event median height": {
+      "value": -43.3857072301329,
+      "text": "−43.4 mV",
+      "meaning": "C5 weak event median height",
+      "file": "suite/settings.json"
+    },
+    "C5 inserted shape median height": {
+      "value": -36.43388292549288,
+      "text": "−36.4 mV",
+      "meaning": "C5 inserted shape median height",
+      "file": "suite/settings.json"
+    },
+    "C6 weak event median height": {
+      "value": -40.02777511117709,
+      "text": "−40.0 mV",
+      "meaning": "C6 weak event median height",
+      "file": "suite/settings.json"
+    },
+    "C6 inserted shape median height": {
+      "value": -32.10826258875816,
+      "text": "−32.1 mV",
+      "meaning": "C6 inserted shape median height",
+      "file": "suite/settings.json"
+    },
+    "C3 hump prominence range": {
+      "value": [
+        2.280821411911191,
+        7.206863300392456
+      ],
+      "text": "2.3 to 7.2 mV",
+      "meaning": "C3 hump prominence range",
+      "file": "suite/settings.json"
+    },
+    "C3 hump traces and variants": {
+      "value": 192,
+      "text": "192",
+      "meaning": "C3 hump traces and variants",
+      "file": "suite/settings.json"
+    },
+    "mouse spikes": {
+      "value": 105,
+      "text": "105",
+      "meaning": "mouse spikes",
+      "file": "origins/measured.json"
+    },
+    "mouse held out spikes": {
+      "value": 24,
+      "text": "24",
+      "meaning": "mouse held out spikes",
+      "file": "origins/measured.json"
+    },
+    "mouse sweeps": {
+      "value": 3,
+      "text": "3",
+      "meaning": "mouse sweeps",
+      "file": "origins/measured.json"
+    },
+    "mouse held out sweeps": {
+      "value": 4,
+      "text": "4",
+      "meaning": "mouse held out sweeps",
+      "file": "origins/measured.json"
+    },
+    "mouse quiet sweeps": {
+      "value": 5,
+      "text": "5",
+      "meaning": "mouse quiet sweeps",
+      "file": "origins/measured.json"
+    },
+    "mouse voltage at -30": {
+      "value": 104,
+      "text": "104",
+      "meaning": "mouse voltage at -30",
+      "file": "origins/measured.json"
+    },
+    "mouse voltage at -15": {
+      "value": 105,
+      "text": "105",
+      "meaning": "mouse voltage at -15",
+      "file": "origins/measured.json"
+    },
+    "mouse voltage at 15": {
+      "value": 105,
+      "text": "105",
+      "meaning": "mouse voltage at 15",
+      "file": "origins/measured.json"
+    },
+    "mouse voltage at 20": {
+      "value": 75,
+      "text": "75",
+      "meaning": "mouse voltage at 20",
+      "file": "origins/measured.json"
+    },
+    "mouse voltage at 25": {
+      "value": 2,
+      "text": "2",
+      "meaning": "mouse voltage at 25",
+      "file": "origins/measured.json"
+    },
+    "mouse voltage at 30": {
+      "value": 0,
+      "text": "0",
+      "meaning": "mouse voltage at 30",
+      "file": "origins/measured.json"
+    },
+    "mouse held out voltage at 30": {
+      "value": 0,
+      "text": "0",
+      "meaning": "mouse held out voltage at 30",
+      "file": "origins/measured.json"
+    },
+    "mouse sweep 20 spikes": {
+      "value": 16,
+      "text": "16",
+      "meaning": "mouse sweep 20 spikes",
+      "file": "origins/measured.json"
+    },
+    "mouse candidates whole window": {
+      "value": 107,
+      "text": "107",
+      "meaning": "mouse candidates whole window",
+      "file": "factors/measured.json"
+    },
+    "mouse candidates 5 ms window": {
+      "value": 105,
+      "text": "105",
+      "meaning": "mouse candidates 5 ms window",
+      "file": "factors/measured.json"
+    },
+    "mouse lag at -15": {
+      "value": 0.22772008154015566,
+      "text": "0.23 ms",
+      "meaning": "mouse lag at -15",
+      "file": "origins/measured.json"
+    },
+    "mouse lag range at -15": {
+      "value": [
+        0.21385650082072516,
+        0.23816901188138218
+      ],
+      "text": "0.21 to 0.24 ms",
+      "meaning": "mouse lag range at -15",
+      "file": "origins/measured.json"
+    },
+    "mouse lag at 0": {
+      "value": 0.1566144387654731,
+      "text": "0.16 ms",
+      "meaning": "mouse lag at 0",
+      "file": "origins/measured.json"
+    },
+    "mouse lag range at 0": {
+      "value": [
+        0.13962080415103628,
+        0.1701541502878854
+      ],
+      "text": "0.14 to 0.17 ms",
+      "meaning": "mouse lag range at 0",
+      "file": "origins/measured.json"
+    },
+    "mouse lag at 15": {
+      "value": 0.024439821045803,
+      "text": "0.02 ms",
+      "meaning": "mouse lag at 15",
+      "file": "origins/measured.json"
+    },
+    "mouse lag range at 15": {
+      "value": [
+        -0.7598767921842864,
+        0.08426843187953637
+      ],
+      "text": "−0.76 to 0.08 ms",
+      "meaning": "mouse lag range at 15",
+      "file": "origins/measured.json"
+    },
+    "mouse lag at 20": {
+      "value": -1.0612703628456757,
+      "text": "−1.06 ms",
+      "meaning": "mouse lag at 20",
+      "file": "origins/measured.json"
+    },
+    "mouse lag range at 20": {
+      "value": [
+        -2.534838444165416,
+        0.017892495833052635
+      ],
+      "text": "−2.53 to 0.02 ms",
+      "meaning": "mouse lag range at 20",
+      "file": "origins/measured.json"
+    },
+    "mouse voltage first at 15": {
+      "value": 36,
+      "text": "36",
+      "meaning": "mouse voltage first at 15",
+      "file": "origins/measured.json"
+    },
+    "mouse voltage first at 20": {
+      "value": 74,
+      "text": "74",
+      "meaning": "mouse voltage first at 20",
+      "file": "origins/measured.json"
+    },
+    "mouse lowest accepted peak": {
+      "value": 11.879,
+      "text": "+11.9 mV",
+      "meaning": "mouse lowest accepted peak",
+      "file": "factors/measured_events.csv"
+    },
+    "mouse quiet rectangles": {
+      "value": 5,
+      "text": "5",
+      "meaning": "mouse quiet rectangles",
+      "file": "factors/measured.json"
+    }
+  },
+  "settings": [
+    0,
+    0.06,
+    0.09,
+    0.1,
+    0.15,
+    0.210913,
+    0.27,
+    0.35,
+    0.5,
+    0.55,
+    0.7,
+    0.83,
+    0.9,
+    1,
+    1.1,
+    1.17,
+    1.5,
+    2,
+    2.3,
+    3,
+    3.13,
+    3.4,
+    4,
+    4.0,
+    5,
+    6,
+    7,
+    8,
+    8.5,
+    9,
+    10,
+    10.48324,
+    11,
+    12,
+    13,
+    13.5,
+    14,
+    15,
+    16,
+    16.5,
+    17,
+    18,
+    18.6,
+    19,
+    19.8,
+    19.8,
+    20,
+    "000020",
+    21,
+    21.8,
+    22.5,
+    23.5,
+    25,
+    26,
+    27,
+    28.7,
+    29,
+    30,
+    31,
+    32,
+    33,
+    33.0,
+    34,
+    35,
+    36.5,
+    38,
+    40,
+    42,
+    44,
+    44.5,
+    45,
+    47,
+    47.4,
+    50,
+    55,
+    60,
+    62.3,
+    64,
+    65,
+    82.8,
+    84,
+    95,
+    99,
+    100,
+    104.6,
+    170,
+    200,
+    500,
+    576,
+    900,
+    2010,
+    2021,
+    2026,
+    48000,
+    48199,
+    61000,
+    61099,
+    1001658958,
+    1003321768
+  ]
+}
