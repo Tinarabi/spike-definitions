@@ -37,7 +37,7 @@ class Onsets(unittest.TestCase):
 
     def test_scaling(self):
         import h5py,tempfile
-        with tempfile.NamedTemporaryFile(suffix='.nwb') as f:
+        with tempfile.NamedTemporaryFile(suffix='.nwb', delete_on_close=False) as f:
             with h5py.File(f.name,'w') as h:
                 for name,kind,unit,scale in [('r','CurrentClampSeries','volts',.001),
                          ('s','CurrentClampStimulusSeries','amperes',1e-12)]:

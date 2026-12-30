@@ -1,8 +1,16 @@
-# spike-definitions
+**Cellular electrophysiology** · [Article](article.md) · [PDF](report/article.pdf) · [Figure data](report/data/) · [Download ZIP](https://github.com/Tinarabi/spike-definitions/archive/refs/heads/main.zip)
 
-**Why can adding a constant to a voltage add a spike to the count?** A study of spike detectors on simulated intracellular traces, with one recorded mouse cell.
+# One voltage trace, two spike counts
+
+A voltage shift leaves every slope intact. It can still change which peaks reach the slope detector. The comparison uses simulated traces and one recorded mouse cell.
 
 ![A simulated voltage trace counted twice. As built, six planted events are counted. With 15 mV added, seven are](report/figures/a03-scene.svg)
+
+> **Try it yourself** · Extract the [ZIP](https://github.com/Tinarabi/spike-definitions/archive/refs/heads/main.zip) and open `report/experiment.html` in a browser. Add 15 mV to the example trace and look for the seventh event. Follow that peak through the voltage gate.
+
+[Check the results](#check-the-results) · [Full report](report/report.pdf)
+
+## What the experiment shows
 
 The slopes are unchanged by the constant. The detector skips peaks below a −40 mV *gate* before it looks at any slope, and the constant lifts a weak peak over that line.
 
@@ -30,22 +38,47 @@ Filled dots are with the gate, open ones without. Which side of −40 mV a shape
 
 In the three sweeps shown, the events accepted by the slope rule peaked well above the gate. It shows that the choice of onset rule matters when the zero moves.
 
-## Run it
+## Check the results
 
-Python 3.13.
+Use Python 3.13 from the repository root. Install Node.js 24 for the browser calculation tests. Create a separate environment for the [pinned packages](requirements.txt). The interactive experiment runs without Python.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+export OPENBLAS_NUM_THREADS=1
+python report/quoted.py --check
+python -m unittest -q
+```
+
+<details>
+<summary>Windows Command Prompt</summary>
+
+```bat
+python -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install -r requirements.txt
+set OPENBLAS_NUM_THREADS=1
+set PYTHONUTF8=1
+python report/quoted.py --check
+python -m unittest -q
+```
+
+</details>
+
+On Windows with Python 3.13, the reported values matched the saved results. **73 of 73 tests passed.**
+
+## Reproduce the analysis
+
+Run these commands in a fresh copy to keep the saved outputs intact.
 
 ```sh
-python3.13 -m venv .venv
-. .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m unittest -q              # all tests, the page test needs node
-python report/quoted.py --check    # every quoted number
 python report/figures.py           # all charts
 ```
 
 `python suite.py` reruns the suite and `python suite_check.py` recomputes it with separate code. They write results, so use a copy. The mouse recording (19.8 MB) is not included. Fetching it and recomputing its part is described in the [notes](NOTES.md#run-it).
 
-## What is where
+## Repository guide
 
 | Path | Content |
 |---|---|
